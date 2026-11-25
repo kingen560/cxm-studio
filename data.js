@@ -1,16 +1,16 @@
 export const DATA = {
   "version": 1,
   "course": "MST 0220",
-  "semester": "Høst 2026",
+  "semester": "Fall 2026",
   "sources": [
     {
       "id": "l12",
-      "title": "Forelesning 12 · Oppsummering og eksamen",
+      "title": "Lecture 12 · Summary and examination",
       "filename": "MST0220_Lecture_12_2026.pdf",
       "path": "course-files/lecture12.pdf",
       "pages": 108,
       "sha256": "449019da115cb3edbbdd75824ab37644309567be4048a5be77d82064252cfed6",
-      "status": "Tekst kontrollert; side 4, 5, 60 og 107 også visuelt kontrollert"
+      "status": "Text reviewed; pages 4, 5, 60 and 107 also visually checked"
     },
     {
       "id": "s0",
@@ -19,7 +19,7 @@ export const DATA = {
       "path": "course-files/source-0.pdf",
       "pages": 29,
       "sha256": "48d9634e59f6b019fd3d680bb0d21b4b5db31217efefaa9b9e4fc76a3bc66e14",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s1",
@@ -28,7 +28,7 @@ export const DATA = {
       "path": "course-files/source-1.pdf",
       "pages": 11,
       "sha256": "2642516849baed460d04ca1d1ddf28fa168c00632bee3dc2cefbd9676db627c2",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s2",
@@ -37,7 +37,7 @@ export const DATA = {
       "path": "course-files/source-2.pdf",
       "pages": 12,
       "sha256": "256c2e8a90639090718a828a0b9e97281edb428672e39c7c7b7a92a9a7f2efe8",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s3",
@@ -46,7 +46,7 @@ export const DATA = {
       "path": "course-files/source-3.pdf",
       "pages": 15,
       "sha256": "6937e3148f77dae4f9887dcc970a8f30868ca785837e20356071fd3bed4cf012",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s4",
@@ -55,7 +55,7 @@ export const DATA = {
       "path": "course-files/source-4.pdf",
       "pages": 29,
       "sha256": "e90ed90256311296f1024f63780c3703f3011a2de4905bf0d8beac85f2b6c0f4",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s5",
@@ -64,7 +64,7 @@ export const DATA = {
       "path": "course-files/source-5.pdf",
       "pages": 24,
       "sha256": "19f8c7f066587d6ec14888ccfa95ee555665f854c525feedd97aa9e31c0c914d",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s6",
@@ -73,7 +73,7 @@ export const DATA = {
       "path": "course-files/source-6.pdf",
       "pages": 15,
       "sha256": "92c61f5faf3d43f430d1b81775ba4542af576eecd11ce4a8a600fc0030cec659",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s7",
@@ -82,7 +82,7 @@ export const DATA = {
       "path": "course-files/source-7.pdf",
       "pages": 31,
       "sha256": "e932452975ad256a9ea370e04acac49ec2ab0725b6824103c6f1f18e4d281060",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s8",
@@ -91,7 +91,7 @@ export const DATA = {
       "path": "course-files/source-8.pdf",
       "pages": 22,
       "sha256": "e03bf4c3d9f214ccc853977fc30a32fd50b50c99b9fdf99708e79a21e5539888",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s9",
@@ -100,7 +100,7 @@ export const DATA = {
       "path": "course-files/source-9.pdf",
       "pages": 14,
       "sha256": "bd9a6d9286369d013512756ac33bef43de70976a0fada075d8a9d482eb8df08f",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s10",
@@ -109,7 +109,7 @@ export const DATA = {
       "path": "course-files/source-10.pdf",
       "pages": 13,
       "sha256": "07146a0a8b81bd27b4945c15d2d07dbedc426e673303e2023ea5105055f9a698",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s11",
@@ -118,7 +118,7 @@ export const DATA = {
       "path": "course-files/source-11.pdf",
       "pages": 19,
       "sha256": "38ac21d16f0c0a658107fca3de95aed90916e5949845b56758fd2876eaf2c837",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s12",
@@ -127,7 +127,7 @@ export const DATA = {
       "path": "course-files/source-12.pdf",
       "pages": 18,
       "sha256": "a2cae8cc55c4c4ab623d86966ecd9fdca1dbd85338a2174110e2b0696e14a3ef",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s13",
@@ -136,7 +136,7 @@ export const DATA = {
       "path": "course-files/source-13.pdf",
       "pages": 25,
       "sha256": "12b41de353082d69d6d7a08dd32b6a50b6b6c3a5007f47d9ea9475a31e4a2194",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s14",
@@ -145,7 +145,7 @@ export const DATA = {
       "path": "course-files/source-14.pdf",
       "pages": 18,
       "sha256": "4fd7f0cb5f0473bc1fa327da199eada114d0143ed9de1552aa701d70a127e245",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s15",
@@ -154,7 +154,7 @@ export const DATA = {
       "path": "course-files/source-15.pdf",
       "pages": 48,
       "sha256": "db92e6c9cc99c81e2afab2e011ac139e394558329670599016de2eb87014e144",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s16",
@@ -163,7 +163,7 @@ export const DATA = {
       "path": "course-files/source-16.pdf",
       "pages": 17,
       "sha256": "220df070c2220fb6ea4a1ab8c05c16adfa1892f2ff83e7b9f51249d106532980",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s17",
@@ -172,7 +172,7 @@ export const DATA = {
       "path": "course-files/source-17.pdf",
       "pages": 24,
       "sha256": "7be5edb08e39fd382e0b4dcb96ea0e973ea16c127c97e0f8ba6cae38e49c475e",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s18",
@@ -181,7 +181,7 @@ export const DATA = {
       "path": "course-files/source-18.pdf",
       "pages": 8,
       "sha256": "08576a21a774ead4841104f101b3a38e62418ec851d703cdfced64ff61ffb1c3",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s19",
@@ -190,7 +190,7 @@ export const DATA = {
       "path": "course-files/source-19.pdf",
       "pages": 48,
       "sha256": "3bc47f9f7457611b1fd6f168730b6274e1956065f2b37fafc1df7f9ba7cdb9f3",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s20",
@@ -199,7 +199,7 @@ export const DATA = {
       "path": "course-files/source-20.pdf",
       "pages": 35,
       "sha256": "7d5e0d2b9b75a198c701c2ea5461da2d9ade575cb910d2023d943b450224de19",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s21",
@@ -208,7 +208,7 @@ export const DATA = {
       "path": "course-files/source-21.pdf",
       "pages": 35,
       "sha256": "1634e5245886e220db50f2b395e564d2af418157e8928ea2a6547cc8510f54aa",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s22",
@@ -217,7 +217,7 @@ export const DATA = {
       "path": "course-files/source-22.pdf",
       "pages": 34,
       "sha256": "8d14e7cb9b08fbac452745bb2a620a6e7159362f6a9bf69accf1e705549b92a5",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s23",
@@ -226,7 +226,7 @@ export const DATA = {
       "path": "course-files/source-23.pdf",
       "pages": 44,
       "sha256": "5c4309e6d8548ede1af8c0c37555681dc7ba9eb1406ab21dea858b9b5181b3c9",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s24",
@@ -235,7 +235,7 @@ export const DATA = {
       "path": "course-files/source-24.pdf",
       "pages": 37,
       "sha256": "e8d3c7b088f777397fd4182cf6423fb7d3c8a5a0a1dfa45e7623807104c7fdf2",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s25",
@@ -244,7 +244,7 @@ export const DATA = {
       "path": "course-files/source-25.pdf",
       "pages": 40,
       "sha256": "bc29b5e4d3d601f039812fe7673a95ce16f662afffe03501dfbb7ded87f13d6f",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s26",
@@ -253,7 +253,7 @@ export const DATA = {
       "path": "course-files/source-26.pdf",
       "pages": 27,
       "sha256": "12ddf98df7989feded1e565f11a7ba7e5d2302cc224e487762cafa6e31344488",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s27",
@@ -262,7 +262,7 @@ export const DATA = {
       "path": "course-files/source-27.pdf",
       "pages": 13,
       "sha256": "b53078860a0c33362a8fd22e277eb60220c16cbec504700ade021a239e4a5993",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s28",
@@ -271,7 +271,7 @@ export const DATA = {
       "path": "course-files/source-28.pdf",
       "pages": 23,
       "sha256": "27dccf3f299e5c0be6e5e556f56047e12d2ae4931e3532044e825e4e68b6db66",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s29",
@@ -280,7 +280,7 @@ export const DATA = {
       "path": "course-files/source-29.pdf",
       "pages": 17,
       "sha256": "610e0aeb52efe3aea669d82dcf1cad94d1928795c1f0c29b24238f5265f46c91",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s30",
@@ -289,7 +289,7 @@ export const DATA = {
       "path": "course-files/source-30.pdf",
       "pages": 17,
       "sha256": "f09b15e6dfa5b95d1113a2361221db25bfd79037d2f13a9ae86866154c5841ed",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s31",
@@ -298,7 +298,7 @@ export const DATA = {
       "path": "course-files/source-31.pdf",
       "pages": 45,
       "sha256": "3742f68414d319317123a5fa84f23dfdf39ff528981d24baa52910572121ce49",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s32",
@@ -307,7 +307,7 @@ export const DATA = {
       "path": "course-files/source-32.pdf",
       "pages": 57,
       "sha256": "35634e16916a99a2e227faf121a4b01fa2f94d3c63a2f733811a4d073264c061",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s33",
@@ -316,7 +316,7 @@ export const DATA = {
       "path": "course-files/source-33.pdf",
       "pages": 12,
       "sha256": "f9651dc84d813512d7a830973f179d8c1f1fa2a935d2b80358279dc108dc3a31",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s34",
@@ -325,7 +325,7 @@ export const DATA = {
       "path": "course-files/source-34.pdf",
       "pages": 15,
       "sha256": "5eddf0ef8e48c802cea45dc94d82a2c04875aa774222ce407ca6ecb9fe6fb413",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s35",
@@ -334,7 +334,7 @@ export const DATA = {
       "path": "course-files/source-35.pdf",
       "pages": 18,
       "sha256": "0f515804db5cf4e9e49bba696d853d54378424886edf212960e5cda929264b49",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s36",
@@ -343,7 +343,7 @@ export const DATA = {
       "path": "course-files/source-36.pdf",
       "pages": 14,
       "sha256": "4bb3bfe693da4b5d19715a52ee417a13301ebcdad005a39f787081982f044003",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s37",
@@ -352,7 +352,7 @@ export const DATA = {
       "path": "course-files/source-37.pdf",
       "pages": 22,
       "sha256": "752771068535119f7e8efd6197ab73c51e80c1a39482afae53e0173028ea83f5",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     },
     {
       "id": "s38",
@@ -361,14 +361,14 @@ export const DATA = {
       "path": "course-files/source-38.pdf",
       "pages": 19,
       "sha256": "0d4b44970ee84c7adad533a4743e06b7a44691eb38aaaa53097215da456d4511",
-      "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+      "status": "Inventoried; topic review where questions reference specific pages"
     }
   ],
   "topics": [
     {
       "id": "cx",
-      "name": "Grunnlaget for CX",
-      "subtitle": "Stimuli, kontekst og kundens responser",
+      "name": "Customer experience",
+      "subtitle": "Stimuli, responses and context",
       "concepts": [
         "cx-1",
         "cx-2",
@@ -383,8 +383,8 @@ export const DATA = {
     },
     {
       "id": "centric",
-      "name": "Kundesentrering",
-      "subtitle": "Organisering, insentiver og verdiskaping",
+      "name": "Customer centricity",
+      "subtitle": "Organisation, priorities and customer needs",
       "concepts": [
         "centric-1",
         "centric-2",
@@ -399,8 +399,8 @@ export const DATA = {
     },
     {
       "id": "participation",
-      "name": "Kundedeltakelse",
-      "subtitle": "Innsats, verdsetting og ansvar",
+      "name": "Customer participation",
+      "subtitle": "Effort, value and attribution",
       "concepts": [
         "participation-1",
         "participation-2",
@@ -414,8 +414,8 @@ export const DATA = {
     },
     {
       "id": "journey",
-      "name": "Kundereisen",
-      "subtitle": "Kontaktpunkter, aktører og overganger",
+      "name": "Customer journeys",
+      "subtitle": "Touchpoints, actors and transitions",
       "concepts": [
         "journey-1",
         "journey-2",
@@ -429,8 +429,8 @@ export const DATA = {
     },
     {
       "id": "tools",
-      "name": "Analyseverktøy",
-      "subtitle": "Fra observasjon til begrunnet tiltak",
+      "name": "Analytical tools",
+      "subtitle": "From observation to justified action",
       "concepts": [
         "tools-1",
         "tools-2",
@@ -446,7 +446,7 @@ export const DATA = {
     {
       "id": "recovery",
       "name": "Service recovery",
-      "subtitle": "Feil, preferanser og veien videre",
+      "subtitle": "Failures, preferences and the way forward",
       "concepts": [
         "recovery-1",
         "recovery-2",
@@ -462,8 +462,8 @@ export const DATA = {
     },
     {
       "id": "climate",
-      "name": "Serviceklima og ansatte",
-      "subtitle": "Hva ledere støtter og belønner",
+      "name": "Service climate and employees",
+      "subtitle": "What leaders support and reward",
       "concepts": [
         "climate-1",
         "climate-2",
@@ -478,8 +478,8 @@ export const DATA = {
     },
     {
       "id": "outside",
-      "name": "Outside-in og måling",
-      "subtitle": "Kundens vurdering av verdi og innovasjon",
+      "name": "Outside-in and measurement",
+      "subtitle": "Customer perceptions of value and innovation",
       "concepts": [
         "outside-1",
         "outside-2",
@@ -493,8 +493,8 @@ export const DATA = {
     },
     {
       "id": "sustainability",
-      "name": "Bærekraftige opplevelser",
-      "subtitle": "Intensjon, bruk og reelle virkninger",
+      "name": "Sustainable experiences",
+      "subtitle": "Intentions, use and actual outcomes",
       "concepts": [
         "sustainability-1",
         "sustainability-2",
@@ -508,8 +508,8 @@ export const DATA = {
     },
     {
       "id": "digital",
-      "name": "Digital CX og AI",
-      "subtitle": "Kanalvalg, automatisering og menneskelig hjelp",
+      "name": "Digital CX and AI",
+      "subtitle": "Channels, automation and human assistance",
       "concepts": [
         "digital-1",
         "digital-2",
@@ -524,8 +524,8 @@ export const DATA = {
     },
     {
       "id": "b2b",
-      "name": "B2B og servitization",
-      "subtitle": "Fra produkt til kundens drift",
+      "name": "B2B and servitization",
+      "subtitle": "From products to customer operations",
       "concepts": [
         "b2b-1",
         "b2b-2",
@@ -541,8 +541,8 @@ export const DATA = {
     },
     {
       "id": "workshop",
-      "name": "Undersøkelse og Cynefin",
-      "subtitle": "Evidens, problemtype og eksperimenter",
+      "name": "Inquiry and Cynefin",
+      "subtitle": "Evidence, problem domains and experiments",
       "concepts": [
         "workshop-1",
         "workshop-2",
@@ -560,137 +560,144 @@ export const DATA = {
     {
       "id": "cx-1",
       "topic": "cx",
-      "label": "Stimuli og responser",
+      "label": "Stimuli and responses",
       "terms": [
         "stimuli",
         "stimulus",
         "respons",
-        "reaction"
+        "reaction",
+        "stimuli and responses"
       ],
-      "lesson": "CX handler om kundens spontane responser på stimuli, ikke selve kontaktpunktet. Ansatte, teknologi og omgivelser kan utløse tanker, følelser og handlinger.",
-      "example": "I eksemplet på side 60 møter to kunder samme tjeneste, men reagerer ulikt. Skill hva de møter fra hvordan de reagerer.",
+      "lesson": "CX concerns customers' spontaneous responses to stimuli, rather than the touchpoint itself. Employees, technology and surroundings can trigger thoughts, feelings and actions.",
+      "example": "In the example on page 60, two customers encounter the same service but respond differently. Separate what they encounter from how they respond.",
       "source": {
         "id": "l12",
         "page": 9
       },
-      "front": "Forklar stimuli og responser og bruk begrepet på et konkret CX-problem.",
-      "back": "CX handler om kundens spontane responser på stimuli, ikke selve kontaktpunktet. Ansatte, teknologi og omgivelser kan utløse tanker, følelser og handlinger."
+      "front": "Explain stimuli and responses and apply the concept to a specific CX problem.",
+      "back": "CX concerns customers' spontaneous responses to stimuli, rather than the touchpoint itself. Employees, technology and surroundings can trigger thoughts, feelings and actions."
     },
     {
       "id": "cx-2",
       "topic": "cx",
-      "label": "Kundekontekst",
+      "label": "Customer context",
       "terms": [
         "kontekst",
         "context",
         "forventning",
-        "expectation"
+        "expectation",
+        "customer context"
       ],
-      "lesson": "Mål, forventninger, tidligere erfaringer og situasjon påvirker hvordan kunden opplever et møte. Organisasjonen kan påvirke stimuli, men ikke fullt ut kontrollere kundens reaksjoner.",
-      "example": "En kunde med dårlig tid kan oppleve samme ventetid annerledes enn en som ønsker veiledning. Dette er en egen illustrasjon av side 11.",
+      "lesson": "Goals, expectations, past experiences and the situation influence how a customer experiences an encounter. An organisation can influence stimuli but cannot fully control customer responses.",
+      "example": "A customer in a hurry may experience the same wait differently from someone seeking advice. This is an original illustration of page 11.",
       "source": {
         "id": "l12",
         "page": 11
       },
-      "front": "Forklar kundekontekst og bruk begrepet på et konkret CX-problem.",
-      "back": "Mål, forventninger, tidligere erfaringer og situasjon påvirker hvordan kunden opplever et møte. Organisasjonen kan påvirke stimuli, men ikke fullt ut kontrollere kundens reaksjoner."
+      "front": "Explain customer context and apply the concept to a specific CX problem.",
+      "back": "Goals, expectations, past experiences and the situation influence how a customer experiences an encounter. An organisation can influence stimuli but cannot fully control customer responses."
     },
     {
       "id": "cx-3",
       "topic": "cx",
-      "label": "CX versus tilfredshet",
+      "label": "CX versus satisfaction",
       "terms": [
         "tilfredshet",
         "satisfaction",
         "service quality",
-        "tjenestekvalitet"
+        "tjenestekvalitet",
+        "cx versus satisfaction"
       ],
-      "lesson": "Opplevelse må skilles fra vurdering av tjenestekvalitet, tilfredshet, verdi i bruk og lojalitet. Bruk presise begreper før du foreslår hvordan de skal måles.",
-      "example": "Be om beskrivelse av hendelse og følelse før du spør hvor fornøyd kunden var. Spørsmålene fanger forskjellige forhold.",
+      "lesson": "Experience should be distinguished from service quality evaluations, satisfaction, value-in-use and loyalty. Define the concepts precisely before proposing how to measure them.",
+      "example": "Ask customers to describe the event and their feelings before asking how satisfied they were. These questions address different things.",
       "source": {
         "id": "l12",
         "page": 12
       },
-      "front": "Forklar cx versus tilfredshet og bruk begrepet på et konkret CX-problem.",
-      "back": "Opplevelse må skilles fra vurdering av tjenestekvalitet, tilfredshet, verdi i bruk og lojalitet. Bruk presise begreper før du foreslår hvordan de skal måles."
+      "front": "Explain cx versus satisfaction and apply the concept to a specific CX problem.",
+      "back": "Experience should be distinguished from service quality evaluations, satisfaction, value-in-use and loyalty. Define the concepts precisely before proposing how to measure them."
     },
     {
       "id": "centric-1",
       "topic": "centric",
-      "label": "Organisatoriske barrierer",
+      "label": "Organisational barriers",
       "terms": [
         "silo",
         "struktur",
         "structure",
         "kultur",
-        "culture"
+        "culture",
+        "organisational barriers"
       ],
-      "lesson": "Shah mfl. peker på kultur, struktur, prosesser og økonomiske måltall som barrierer. Mer kundedata alene endrer ikke hva avdelingene prioriterer.",
-      "example": "Side 60 beskriver feedback kombinert med salgsbelønning: koble insentivene til atferd og konsekvenser for kunden.",
+      "lesson": "Shah et al. identify culture, structure, processes and financial metrics as barriers. More customer data alone does not change departmental priorities.",
+      "example": "Page 60 describes feedback alongside sales rewards: connect incentives to behaviour and consequences for customers.",
       "source": {
         "id": "s10",
         "page": 2
       },
-      "front": "Forklar organisatoriske barrierer og bruk begrepet på et konkret CX-problem.",
-      "back": "Shah mfl. peker på kultur, struktur, prosesser og økonomiske måltall som barrierer. Mer kundedata alene endrer ikke hva avdelingene prioriterer."
+      "front": "Explain organisational barriers and apply the concept to a specific CX problem.",
+      "back": "Shah et al. identify culture, structure, processes and financial metrics as barriers. More customer data alone does not change departmental priorities."
     },
     {
       "id": "centric-2",
       "topic": "centric",
-      "label": "Ledelse og måltall",
+      "label": "Leadership and metrics",
       "terms": [
         "ledelse",
         "leadership",
         "insentiv",
         "incentive",
         "måltall",
-        "metric"
+        "metric",
+        "leadership and metrics"
       ],
-      "lesson": "Kundesentrering krever ledelsesforankring, organisatorisk tilpasning, system- og prosesstøtte og reviderte måltall. Tiltak bør knyttes til en konkret barriere.",
-      "example": "La et team eie hele kundereisen og vurder det på relevante kundeutfall i tillegg til salg. Dette er et øvingsforslag, ikke en ferdig oppskrift fra artikkelen.",
+      "lesson": "Customer centricity requires leadership commitment, organisational alignment, systems and process support, and revised metrics. Link each intervention to a specific barrier.",
+      "example": "Give a team responsibility for the entire journey and assess relevant customer outcomes alongside sales. This is a practice suggestion, not a ready-made prescription from the article.",
       "source": {
         "id": "s10",
         "page": 2
       },
-      "front": "Forklar ledelse og måltall og bruk begrepet på et konkret CX-problem.",
-      "back": "Kundesentrering krever ledelsesforankring, organisatorisk tilpasning, system- og prosesstøtte og reviderte måltall. Tiltak bør knyttes til en konkret barriere."
+      "front": "Explain leadership and metrics and apply the concept to a specific CX problem.",
+      "back": "Customer centricity requires leadership commitment, organisational alignment, systems and process support, and revised metrics. Link each intervention to a specific barrier."
     },
     {
       "id": "centric-3",
       "topic": "centric",
-      "label": "Valg av målgruppe",
+      "label": "Choosing target customers",
       "terms": [
         "målgruppe",
         "target",
         "behov",
-        "need"
+        "need",
+        "choosing target customers"
       ],
-      "lesson": "Kundesentrering betyr å velge kunder eller kundegrupper, forstå behov og støtte dem. Det betyr ikke at kunden alltid har rett eller at alt er et kundeserviceproblem.",
-      "example": "En bank kan avslå en uegnet løsning og samtidig foreslå et alternativ som dekker kundens behov.",
+      "lesson": "Customer centricity involves selecting customers or groups, understanding their needs and supporting them. It does not mean that the customer is always right or that everything is a customer service issue.",
+      "example": "A bank can decline an unsuitable solution while proposing an alternative that meets the customer's needs.",
       "source": {
         "id": "l12",
         "page": 23
       },
-      "front": "Forklar valg av målgruppe og bruk begrepet på et konkret CX-problem.",
-      "back": "Kundesentrering betyr å velge kunder eller kundegrupper, forstå behov og støtte dem. Det betyr ikke at kunden alltid har rett eller at alt er et kundeserviceproblem."
+      "front": "Explain choosing target customers and apply the concept to a specific CX problem.",
+      "back": "Customer centricity involves selecting customers or groups, understanding their needs and supporting them. It does not mean that the customer is always right or that everything is a customer service issue."
     },
     {
       "id": "participation-1",
       "topic": "participation",
-      "label": "IKEA-effekten",
+      "label": "The IKEA effect",
       "terms": [
         "ikea",
         "egeninnsats",
-        "labor"
+        "labor",
+        "the ikea effect"
       ],
-      "lesson": "Egeninnsats kan øke verdsettingen av det kunden lager. Norton mfl. viser samtidig at vellykket fullføring er en viktig betingelse; mer arbeid er ikke alltid bedre.",
-      "example": "Forelesningens eksempel er et personlig tilpasset produkt. Artikkelen undersøker blant annet esker, origami og Lego.",
+      "lesson": "Customers' own effort can increase their valuation of what they create. Norton et al. also show that successful completion is an important condition; more work is not always better.",
+      "example": "The lecture uses a customised product as an example. The article studies boxes, origami and Lego, among other tasks.",
       "source": {
         "id": "s18",
         "page": 1
       },
-      "front": "Forklar ikea-effekten og bruk begrepet på et konkret CX-problem.",
-      "back": "Egeninnsats kan øke verdsettingen av det kunden lager. Norton mfl. viser samtidig at vellykket fullføring er en viktig betingelse; mer arbeid er ikke alltid bedre."
+      "front": "Explain the ikea effect and apply the concept to a specific CX problem.",
+      "back": "Customers' own effort can increase their valuation of what they create. Norton et al. also show that successful completion is an important condition; more work is not always better."
     },
     {
       "id": "participation-2",
@@ -701,95 +708,100 @@ export const DATA = {
         "self serving",
         "selvtjenende",
         "skyld",
-        "blame"
+        "blame",
+        "self-serving bias"
       ],
-      "lesson": "Kunder kan tilskrive vellykkede utfall egen innsats og evne, og mislykkede utfall eksterne forhold. Skill produktets verdi fra kundens vurdering av bedriften.",
-      "example": "På side 30 forklares dette med eksamensresultater: suksess knyttes til egen innsats, nederlag til en urettferdig eksamen.",
+      "lesson": "Customers may attribute successful outcomes to their own effort and ability, and unsuccessful outcomes to external circumstances. Distinguish product value from the customer's evaluation of the firm.",
+      "example": "Page 30 illustrates this with exam results: success is attributed to personal effort, failure to an unfair exam.",
       "source": {
         "id": "l12",
         "page": 30
       },
-      "front": "Forklar self-serving bias og bruk begrepet på et konkret CX-problem.",
-      "back": "Kunder kan tilskrive vellykkede utfall egen innsats og evne, og mislykkede utfall eksterne forhold. Skill produktets verdi fra kundens vurdering av bedriften."
+      "front": "Explain self-serving bias and apply the concept to a specific CX problem.",
+      "back": "Customers may attribute successful outcomes to their own effort and ability, and unsuccessful outcomes to external circumstances. Distinguish product value from the customer's evaluation of the firm."
     },
     {
       "id": "participation-3",
       "topic": "participation",
-      "label": "Utforming av kunderollen",
+      "label": "Designing the customer role",
       "terms": [
         "rolle",
         "role",
         "støtte",
         "support",
-        "fullfør"
+        "fullfør",
+        "designing the customer role"
       ],
-      "lesson": "Vurder hvilken innsats kunden kan og ønsker å bidra med, og hvilken støtte som trengs. Forelesningen ber om å vurdere både fordeler og ekstra innsats eller stress.",
-      "example": "Gi veiledning og en vei til fullføring i en tilpasningsprosess. Dette tiltaket er en anvendelse av pensum, ikke et universelt forskningsfunn.",
+      "lesson": "Consider the effort customers can and want to contribute and the support they need. The lecture asks you to consider benefits alongside additional effort or stress.",
+      "example": "Provide guidance and a route to completion in a customisation process. This is an application of the course material, not a universal research finding.",
       "source": {
         "id": "l12",
         "page": 25
       },
-      "front": "Forklar utforming av kunderollen og bruk begrepet på et konkret CX-problem.",
-      "back": "Vurder hvilken innsats kunden kan og ønsker å bidra med, og hvilken støtte som trengs. Forelesningen ber om å vurdere både fordeler og ekstra innsats eller stress."
+      "front": "Explain designing the customer role and apply the concept to a specific CX problem.",
+      "back": "Consider the effort customers can and want to contribute and the support they need. The lecture asks you to consider benefits alongside additional effort or stress."
     },
     {
       "id": "journey-1",
       "topic": "journey",
-      "label": "Reisen over tid",
+      "label": "The journey over time",
       "terms": [
         "reise",
         "journey",
         "før",
         "prepurchase",
-        "etter"
+        "etter",
+        "the journey over time"
       ],
-      "lesson": "Analyser opplevelsen på tvers av hendelser og tid, ikke bare ett servicemøte. Forelesningen fremhever også ulike aktører og kontaktpunkter.",
-      "example": "En netthandel kan inkludere søk, betaling, levering, bruk og retur. Dette er et eget eksempel på en sammenhengende reise.",
+      "lesson": "Analyse experience across events and time, rather than only a single service encounter. The lecture also highlights different actors and touchpoints.",
+      "example": "An online purchase may include search, payment, delivery, use and returns. This is an original example of a connected journey.",
       "source": {
         "id": "l12",
         "page": 34
       },
-      "front": "Forklar reisen over tid og bruk begrepet på et konkret CX-problem.",
-      "back": "Analyser opplevelsen på tvers av hendelser og tid, ikke bare ett servicemøte. Forelesningen fremhever også ulike aktører og kontaktpunkter."
+      "front": "Explain the journey over time and apply the concept to a specific CX problem.",
+      "back": "Analyse experience across events and time, rather than only a single service encounter. The lecture also highlights different actors and touchpoints."
     },
     {
       "id": "journey-2",
       "topic": "journey",
-      "label": "Kontroll og påvirkning",
+      "label": "Control and influence",
       "terms": [
         "kontroll",
         "control",
         "påvirk",
         "influence",
-        "partner"
+        "partner",
+        "control and influence"
       ],
-      "lesson": "Skill det virksomheten kontrollerer fra det den bare kan påvirke. Andre aktører kan endre kundens erfaring med en samlet tjeneste.",
-      "example": "En forhandler kan styre egen informasjon, men er avhengig av transportør og kundens situasjon ved levering.",
+      "lesson": "Distinguish what the organisation controls from what it can only influence. Other actors may change a customer's experience of the overall service.",
+      "example": "A retailer can control its own information but depends on the carrier and the customer's situation at delivery.",
       "source": {
         "id": "l12",
         "page": 34
       },
-      "front": "Forklar kontroll og påvirkning og bruk begrepet på et konkret CX-problem.",
-      "back": "Skill det virksomheten kontrollerer fra det den bare kan påvirke. Andre aktører kan endre kundens erfaring med en samlet tjeneste."
+      "front": "Explain control and influence and apply the concept to a specific CX problem.",
+      "back": "Distinguish what the organisation controls from what it can only influence. Other actors may change a customer's experience of the overall service."
     },
     {
       "id": "journey-3",
       "topic": "journey",
-      "label": "Kanaloverganger",
+      "label": "Channel transitions",
       "terms": [
         "omnikanal",
         "omnichannel",
         "kanal",
-        "channel"
+        "channel",
+        "channel transitions"
       ],
-      "lesson": "Undersøk hva som skjer når kunden skifter kanal. Et digitalt og et fysisk møte kan fungere hver for seg, men overgangen kan likevel bryte sammen.",
-      "example": "Hvis retur registrert i appen ikke finnes i butikken, må kunden bære kostnaden ved overgangen.",
+      "lesson": "Investigate what happens when customers switch channels. Digital and physical encounters may each work well while the transition still breaks down.",
+      "example": "If a return registered in the app is not visible in the store, the customer bears the cost of the transition.",
       "source": {
         "id": "l12",
         "page": 86
       },
-      "front": "Forklar kanaloverganger og bruk begrepet på et konkret CX-problem.",
-      "back": "Undersøk hva som skjer når kunden skifter kanal. Et digitalt og et fysisk møte kan fungere hver for seg, men overgangen kan likevel bryte sammen."
+      "front": "Explain channel transitions and apply the concept to a specific CX problem.",
+      "back": "Investigate what happens when customers switch channels. Digital and physical encounters may each work well while the transition still breaks down."
     },
     {
       "id": "tools-1",
@@ -798,356 +810,374 @@ export const DATA = {
       "terms": [
         "mystery",
         "observasjon",
-        "observation"
+        "observation",
+        "mystery shopping"
       ],
-      "lesson": "Mystery shopping kan brukes til å undersøke hvordan tjenesten leveres. Forelesningen kobler metoden til blant annet pålitelighet, respons, trygghet, empati og fysiske forhold.",
-      "example": "I pakkecaset kan en testkunde registrere om hentemeldingen samsvarer med det som faktisk skjer på hentestedet.",
+      "lesson": "Mystery shopping can investigate how a service is delivered. The lecture connects it to reliability, responsiveness, assurance, empathy and physical aspects, among other dimensions.",
+      "example": "In the parcel case, a test customer can record whether the collection notification matches what actually happens at the collection point.",
       "source": {
         "id": "l12",
         "page": 43
       },
-      "front": "Forklar mystery shopping og bruk begrepet på et konkret CX-problem.",
-      "back": "Mystery shopping kan brukes til å undersøke hvordan tjenesten leveres. Forelesningen kobler metoden til blant annet pålitelighet, respons, trygghet, empati og fysiske forhold."
+      "front": "Explain mystery shopping and apply the concept to a specific CX problem.",
+      "back": "Mystery shopping can investigate how a service is delivered. The lecture connects it to reliability, responsiveness, assurance, empathy and physical aspects, among other dimensions."
     },
     {
       "id": "tools-2",
       "topic": "tools",
-      "label": "Metodevalg",
+      "label": "Choosing a method",
       "terms": [
         "blueprint",
         "journey map",
         "kundereisekart",
         "metode",
-        "method"
+        "method",
+        "choosing a method"
       ],
-      "lesson": "Begrunn verktøyet ut fra spørsmålet. På side 60 er mystery shopping, kundereisekart og service blueprinting alternative innganger til å undersøke samme feil.",
-      "example": "Et kundereisekart kan ordne hendelser fra kundens perspektiv. Et blueprint kan rette analysen mot leveranseprosessene. Kontroller detaljene i Bitner-artikkelen.",
+      "lesson": "Justify the tool in relation to the question. Page 60 presents mystery shopping, customer journey mapping and service blueprinting as alternative approaches to investigating the same failure.",
+      "example": "A journey map can organise events from the customer's perspective. A blueprint can focus analysis on delivery processes. Check the details in the Bitner article.",
       "source": {
         "id": "l12",
         "page": 60
       },
-      "front": "Forklar metodevalg og bruk begrepet på et konkret CX-problem.",
-      "back": "Begrunn verktøyet ut fra spørsmålet. På side 60 er mystery shopping, kundereisekart og service blueprinting alternative innganger til å undersøke samme feil."
+      "front": "Explain choosing a method and apply the concept to a specific CX problem.",
+      "back": "Justify the tool in relation to the question. Page 60 presents mystery shopping, customer journey mapping and service blueprinting as alternative approaches to investigating the same failure."
     },
     {
       "id": "tools-3",
       "topic": "tools",
-      "label": "Observasjon versus tolkning",
+      "label": "Observation versus interpretation",
       "terms": [
         "tolkning",
         "inference",
         "rapportert",
         "reported",
         "observert",
-        "observed"
+        "observed",
+        "observation versus interpretation"
       ],
-      "lesson": "Skill mellom hva du observerer, hva kunden rapporterer og hva du selv slutter. Ulike opplevelsesmoduser trenger ulike former for data.",
-      "example": "At en kunde ringer er observert atferd. At kunden er utrygg er en hypotese inntil du har relevant støtte.",
+      "lesson": "Distinguish what you observe, what customers report and what you infer. Different modes of experience require different forms of data.",
+      "example": "A customer making a phone call is observed behaviour. The customer feeling uncertain is a hypothesis until relevant evidence supports it.",
       "source": {
         "id": "l12",
         "page": 104
       },
-      "front": "Forklar observasjon versus tolkning og bruk begrepet på et konkret CX-problem.",
-      "back": "Skill mellom hva du observerer, hva kunden rapporterer og hva du selv slutter. Ulike opplevelsesmoduser trenger ulike former for data."
+      "front": "Explain observation versus interpretation and apply the concept to a specific CX problem.",
+      "back": "Distinguish what you observe, what customers report and what you infer. Different modes of experience require different forms of data."
     },
     {
       "id": "recovery-1",
       "topic": "recovery",
-      "label": "Recovery-preferanser",
+      "label": "Recovery preferences",
       "terms": [
         "contractual",
         "kontrakt",
         "relasjon",
         "relational",
         "interactive",
-        "interaktiv"
+        "interaktiv",
+        "recovery preferences"
       ],
-      "lesson": "Kontraktuelle preferanser retter seg mot kompensasjon eller erstatning, relasjonelle mot tilpasning og prioritering, og interaktive mot prosessen og kundens rolle.",
-      "example": "Pakkecaset på side 60 sammenligner en kunde som trenger pakken nå med en som har kjøpt en erstatning og vil ha pengene tilbake.",
+      "lesson": "Contractual preferences concern compensation or replacement, relational preferences concern customisation and prioritisation, and interactive preferences concern the process and the customer's role.",
+      "example": "The parcel case on page 60 compares a customer who needs the parcel immediately with one who has bought a replacement and wants a refund.",
       "source": {
         "id": "l12",
         "page": 57
       },
-      "front": "Forklar recovery-preferanser og bruk begrepet på et konkret CX-problem.",
-      "back": "Kontraktuelle preferanser retter seg mot kompensasjon eller erstatning, relasjonelle mot tilpasning og prioritering, og interaktive mot prosessen og kundens rolle."
+      "front": "Explain recovery preferences and apply the concept to a specific CX problem.",
+      "back": "Contractual preferences concern compensation or replacement, relational preferences concern customisation and prioritisation, and interactive preferences concern the process and the customer's role."
     },
     {
       "id": "recovery-2",
       "topic": "recovery",
-      "label": "Situasjonsavhengig tilpasning",
+      "label": "Situational adaptation",
       "terms": [
         "situasjon",
         "situational",
         "tilpass",
         "match",
         "preferanse",
-        "preference"
+        "preference",
+        "situational adaptation"
       ],
-      "lesson": "Preferanser er ikke faste kundetyper. Undersøk behov i den aktuelle situasjonen og gi ansatte handlingsrom til å tilpasse løsningene.",
-      "example": "Spør om kunden trenger en rask erstatning, prioritet eller refusjon; ikke anta at alle ønsker en rabattkode.",
+      "lesson": "Preferences are not fixed customer types. Investigate needs in the current situation and give employees room to adapt solutions.",
+      "example": "Ask whether the customer needs a quick replacement, priority or a refund; do not assume everyone wants a discount code.",
       "source": {
         "id": "l12",
         "page": 58
       },
-      "front": "Forklar situasjonsavhengig tilpasning og bruk begrepet på et konkret CX-problem.",
-      "back": "Preferanser er ikke faste kundetyper. Undersøk behov i den aktuelle situasjonen og gi ansatte handlingsrom til å tilpasse løsningene."
+      "front": "Explain situational adaptation and apply the concept to a specific CX problem.",
+      "back": "Preferences are not fixed customer types. Investigate needs in the current situation and give employees room to adapt solutions."
     },
     {
       "id": "recovery-3",
       "topic": "recovery",
-      "label": "Recovery-reisen",
+      "label": "The recovery journey",
       "terms": [
         "prerecovery",
         "postrecovery",
         "før",
         "etter",
         "oppfølging",
-        "follow-up"
+        "follow-up",
+        "the recovery journey"
       ],
-      "lesson": "Recovery-reisen omfatter før-, under- og etterfasen. Problemforståelse og reaksjoner etterfølges av løsning og vurdering av om kunden vender tilbake til den ordinære reisen.",
-      "example": "Følg opp om den nye leveransen faktisk kom frem, ikke bare om klagen ble lukket.",
+      "lesson": "The recovery journey includes pre-recovery, recovery and post-recovery phases. Understanding the problem and initial reactions is followed by resolution and assessment of whether the customer returns to the ordinary journey.",
+      "example": "Follow up on whether the replacement delivery actually arrived, not just whether the complaint was closed.",
       "source": {
         "id": "l12",
         "page": 54
       },
-      "front": "Forklar recovery-reisen og bruk begrepet på et konkret CX-problem.",
-      "back": "Recovery-reisen omfatter før-, under- og etterfasen. Problemforståelse og reaksjoner etterfølges av løsning og vurdering av om kunden vender tilbake til den ordinære reisen."
+      "front": "Explain the recovery journey and apply the concept to a specific CX problem.",
+      "back": "The recovery journey includes pre-recovery, recovery and post-recovery phases. Understanding the problem and initial reactions is followed by resolution and assessment of whether the customer returns to the ordinary journey."
     },
     {
       "id": "climate-1",
       "topic": "climate",
-      "label": "Delt serviceklima",
+      "label": "Shared service climate",
       "terms": [
         "serviceklima",
         "service climate",
         "belønn",
-        "reward"
+        "reward",
+        "shared service climate"
       ],
-      "lesson": "Serviceklima er ansattes delte oppfatning av praksiser, rutiner og det som forventes, støttes og belønnes med vekt på servicekvalitet. Det er ikke det samme som jobbtilfredshet.",
-      "example": "Hvis ledere belønner raske avslutninger, kan ansatte oppleve at grundig hjelp ikke verdsettes. Dette er en anvendelse på caset.",
+      "lesson": "Service climate is employees' shared perception of practices, procedures and what is expected, supported and rewarded in relation to service quality. It is not the same as job satisfaction.",
+      "example": "If leaders reward quick closures, employees may perceive that thorough assistance is not valued. This is an application to the case.",
       "source": {
         "id": "s11",
         "page": 2
       },
-      "front": "Forklar delt serviceklima og bruk begrepet på et konkret CX-problem.",
-      "back": "Serviceklima er ansattes delte oppfatning av praksiser, rutiner og det som forventes, støttes og belønnes med vekt på servicekvalitet. Det er ikke det samme som jobbtilfredshet."
+      "front": "Explain shared service climate and apply the concept to a specific CX problem.",
+      "back": "Service climate is employees' shared perception of practices, procedures and what is expected, supported and rewarded in relation to service quality. It is not the same as job satisfaction."
     },
     {
       "id": "climate-2",
       "topic": "climate",
-      "label": "Systemstøtte og ledelse",
+      "label": "Systems support and leadership",
       "terms": [
         "system",
         "ledelse",
         "leadership",
         "støtte",
-        "support"
+        "support",
+        "systems support and leadership"
       ],
-      "lesson": "Bowen og Schneider omtaler ledelse, HR-praksiser og systemstøtte som forutsetninger. Analysen må koble intern organisering til hva kunden faktisk møter.",
-      "example": "Gi ansatte tilgang til samtalen kunden allerede har hatt i appen, og tid til å ta ansvar for overgangen.",
+      "lesson": "Bowen and Schneider discuss leadership, HR practices and systems support as antecedents. Analysis should connect internal organisation to what the customer actually encounters.",
+      "example": "Give employees access to the conversation the customer already had in the app and time to take responsibility for the transition.",
       "source": {
         "id": "s11",
         "page": 2
       },
-      "front": "Forklar systemstøtte og ledelse og bruk begrepet på et konkret CX-problem.",
-      "back": "Bowen og Schneider omtaler ledelse, HR-praksiser og systemstøtte som forutsetninger. Analysen må koble intern organisering til hva kunden faktisk møter."
+      "front": "Explain systems support and leadership and apply the concept to a specific CX problem.",
+      "back": "Bowen and Schneider discuss leadership, HR practices and systems support as antecedents. Analysis should connect internal organisation to what the customer actually encounters."
     },
     {
       "id": "climate-3",
       "topic": "climate",
-      "label": "Adaptiv atferd",
+      "label": "Adaptive behaviour",
       "terms": [
         "adaptiv",
         "adaptive",
         "tilpas",
-        "customiz"
+        "customiz",
+        "adaptive behaviour"
       ],
-      "lesson": "Ansatte kan tilpasse sin atferd til møtet og tilpasse selve tilbudet til kundens forventninger. Forelesningen skiller disse to formene.",
-      "example": "En ansatt kan forklare roligere uten å endre tjenesten, eller endre leveringsmåten. Dette er to forskjellige tilpasninger.",
+      "lesson": "Employees can adapt their behaviour to the encounter and adapt the offering itself to customer expectations. The lecture distinguishes these two forms.",
+      "example": "An employee can explain more calmly without changing the service, or change the delivery method. These are two different adaptations.",
       "source": {
         "id": "l12",
         "page": 64
       },
-      "front": "Forklar adaptiv atferd og bruk begrepet på et konkret CX-problem.",
-      "back": "Ansatte kan tilpasse sin atferd til møtet og tilpasse selve tilbudet til kundens forventninger. Forelesningen skiller disse to formene."
+      "front": "Explain adaptive behaviour and apply the concept to a specific CX problem.",
+      "back": "Employees can adapt their behaviour to the encounter and adapt the offering itself to customer expectations. The lecture distinguishes these two forms."
     },
     {
       "id": "outside-1",
       "topic": "outside",
-      "label": "Outside-in-perspektivet",
+      "label": "The outside-in perspective",
       "terms": [
         "outside-in",
         "outside in",
         "kundens perspektiv",
-        "customer perspective"
+        "customer perspective",
+        "the outside-in perspective"
       ],
-      "lesson": "Vurder endringer fra kundens perspektiv. Ledelsens vurdering av en innovasjon kan avvike fra hvordan kunder vurderer den.",
-      "example": "En ny appfunksjon kan være teknisk imponerende, men ikke hjelpe kunden med det kunden prøver å gjøre.",
+      "lesson": "Evaluate changes from the customer's perspective. Management's assessment of an innovation may differ from how customers evaluate it.",
+      "example": "A new app feature may be technically impressive without helping the customer accomplish their task.",
       "source": {
         "id": "l12",
         "page": 67
       },
-      "front": "Forklar outside-in-perspektivet og bruk begrepet på et konkret CX-problem.",
-      "back": "Vurder endringer fra kundens perspektiv. Ledelsens vurdering av en innovasjon kan avvike fra hvordan kunder vurderer den."
+      "front": "Explain the outside-in perspective and apply the concept to a specific CX problem.",
+      "back": "Evaluate changes from the customer's perspective. Management's assessment of an innovation may differ from how customers evaluate it."
     },
     {
       "id": "outside-2",
       "topic": "outside",
-      "label": "Tilfredshet og lojalitet",
+      "label": "Satisfaction and loyalty",
       "terms": [
         "tilfredshet",
         "satisfaction",
         "lojalitet",
-        "loyalty"
+        "loyalty",
+        "satisfaction and loyalty"
       ],
-      "lesson": "Tilfredshet er en vurdering av oppfyllelse, mens lojalitet handler om vedvarende forpliktelse til gjenkjøp. Ikke bruk begrepene som synonymer.",
-      "example": "En fornøyd kunde kan likevel velge et alternativ; undersøk både kundens vurdering og videre valg.",
+      "lesson": "Satisfaction is an evaluation of fulfilment, whereas loyalty concerns an enduring commitment to repurchase. Do not use the terms as synonyms.",
+      "example": "A satisfied customer may still choose an alternative; investigate both the customer's evaluation and subsequent choices.",
       "source": {
         "id": "l12",
         "page": 68
       },
-      "front": "Forklar tilfredshet og lojalitet og bruk begrepet på et konkret CX-problem.",
-      "back": "Tilfredshet er en vurdering av oppfyllelse, mens lojalitet handler om vedvarende forpliktelse til gjenkjøp. Ikke bruk begrepene som synonymer."
+      "front": "Explain satisfaction and loyalty and apply the concept to a specific CX problem.",
+      "back": "Satisfaction is an evaluation of fulfilment, whereas loyalty concerns an enduring commitment to repurchase. Do not use the terms as synonyms."
     },
     {
       "id": "outside-3",
       "topic": "outside",
-      "label": "Flere former for evidens",
+      "label": "Multiple forms of evidence",
       "terms": [
         "måle",
         "measure",
         "atferd",
         "behaviour",
         "behavior",
-        "intervju"
+        "intervju",
+        "multiple forms of evidence"
       ],
-      "lesson": "Forelesningen spør hva tilfredshetstall kan overse. Velg data som faktisk belyser tiltaket, kundens erfaring og relevante utfall.",
-      "example": "Kombiner kunders forklaringer med bruk, frafall eller gjenkjøp der dette er relevant; et øvingsforslag som må begrunnes.",
+      "lesson": "The lecture asks what satisfaction scores may overlook. Choose data that illuminate the intervention, the customer's experience and relevant outcomes.",
+      "example": "Combine customer explanations with usage, dropout or repurchase where relevant; this is a practice suggestion that needs justification.",
       "source": {
         "id": "l12",
         "page": 67
       },
-      "front": "Forklar flere former for evidens og bruk begrepet på et konkret CX-problem.",
-      "back": "Forelesningen spør hva tilfredshetstall kan overse. Velg data som faktisk belyser tiltaket, kundens erfaring og relevante utfall."
+      "front": "Explain multiple forms of evidence and apply the concept to a specific CX problem.",
+      "back": "The lecture asks what satisfaction scores may overlook. Choose data that illuminate the intervention, the customer's experience and relevant outcomes."
     },
     {
       "id": "sustainability-1",
       "topic": "sustainability",
-      "label": "Bærekraftens dimensjoner",
+      "label": "Dimensions of sustainability",
       "terms": [
         "miljø",
         "environment",
         "sosial",
         "social",
         "økonom",
-        "financial"
+        "financial",
+        "dimensions of sustainability"
       ],
-      "lesson": "Forelesningen skiller miljømessig, sosial og økonomisk bærekraft. Spør hva som skal være bærekraftig, for hvem og hvordan det kan undersøkes.",
-      "example": "Et delingstilbud må vurderes på mer enn popularitet: hvilke virkninger har faktisk bruk?",
+      "lesson": "The lecture distinguishes environmental, social and economic sustainability. Ask what should be sustainable, for whom and how it can be investigated.",
+      "example": "Assess a sharing service on more than popularity: what effects does actual use have?",
       "source": {
         "id": "l12",
         "page": 73
       },
-      "front": "Forklar bærekraftens dimensjoner og bruk begrepet på et konkret CX-problem.",
-      "back": "Forelesningen skiller miljømessig, sosial og økonomisk bærekraft. Spør hva som skal være bærekraftig, for hvem og hvordan det kan undersøkes."
+      "front": "Explain dimensions of sustainability and apply the concept to a specific CX problem.",
+      "back": "The lecture distinguishes environmental, social and economic sustainability. Ask what should be sustainable, for whom and how it can be investigated."
     },
     {
       "id": "sustainability-2",
       "topic": "sustainability",
-      "label": "Intensjon og anvendelse",
+      "label": "Intention and use",
       "terms": [
         "intensjon",
         "intention",
         "bruk",
         "use",
-        "rebound"
+        "rebound",
+        "intention and use"
       ],
-      "lesson": "En god intensjon garanterer ikke ønsket effekt i bruk. Forelesningen bruker økt bruk av elbiler som eksempel på en mulig motvirkende effekt.",
-      "example": "Spør om et grønt tilbud erstatter noe mer belastende eller utløser ekstra forbruk. Unngå å anta svaret.",
+      "lesson": "A good intention does not guarantee the desired effect in use. The lecture uses increased electric car use as an example of a possible counteracting effect.",
+      "example": "Ask whether a green offering replaces something more harmful or generates additional consumption. Do not assume the answer.",
       "source": {
         "id": "l12",
         "page": 75
       },
-      "front": "Forklar intensjon og anvendelse og bruk begrepet på et konkret CX-problem.",
-      "back": "En god intensjon garanterer ikke ønsket effekt i bruk. Forelesningen bruker økt bruk av elbiler som eksempel på en mulig motvirkende effekt."
+      "front": "Explain intention and use and apply the concept to a specific CX problem.",
+      "back": "A good intention does not guarantee the desired effect in use. The lecture uses increased electric car use as an example of a possible counteracting effect."
     },
     {
       "id": "sustainability-3",
       "topic": "sustainability",
-      "label": "Attraktivitet og effekt",
+      "label": "Attractiveness and impact",
       "terms": [
         "outside-in",
         "outside in",
         "attraktiv",
         "attract",
         "måle",
-        "measure"
+        "measure",
+        "attractiveness and impact"
       ],
-      "lesson": "Side 107 ber om både kundens vurdering av et bærekraftig alternativ og måling av om det oppnår tilsiktet effekt. Hold de to vurderingene fra hverandre.",
-      "example": "Kundene kan like ideen, men velge raskere levering. Undersøk praktiske hensyn og mål faktisk endring i transport.",
+      "lesson": "Page 107 asks about both customer evaluations of a sustainable alternative and measurement of its intended effect. Keep these two assessments separate.",
+      "example": "Customers may like the idea but choose faster delivery. Investigate practical considerations and measure actual transport changes.",
       "source": {
         "id": "l12",
         "page": 107
       },
-      "front": "Forklar attraktivitet og effekt og bruk begrepet på et konkret CX-problem.",
-      "back": "Side 107 ber om både kundens vurdering av et bærekraftig alternativ og måling av om det oppnår tilsiktet effekt. Hold de to vurderingene fra hverandre."
+      "front": "Explain attractiveness and impact and apply the concept to a specific CX problem.",
+      "back": "Page 107 asks about both customer evaluations of a sustainable alternative and measurement of its intended effect. Keep these two assessments separate."
     },
     {
       "id": "digital-1",
       "topic": "digital",
-      "label": "Kontekstavhengig digital design",
+      "label": "Context-dependent digital design",
       "terms": [
         "kontekst",
         "context",
         "kjøp",
-        "purchase"
+        "purchase",
+        "context-dependent digital design"
       ],
-      "lesson": "Forelesningen spør hvorfor samme digitale design kan fungere forskjellig ved ulike kjøp. Begrunn designet med kundens oppgave og situasjon.",
-      "example": "Et enkelt gjenkjøp og et usikkert førstegangskjøp kan kreve forskjellig informasjon og støtte.",
+      "lesson": "The lecture asks why the same digital design may work differently across purchases. Justify the design in relation to the customer's task and situation.",
+      "example": "A simple repeat purchase and an uncertain first purchase may require different information and support.",
       "source": {
         "id": "l12",
         "page": 86
       },
-      "front": "Forklar kontekstavhengig digital design og bruk begrepet på et konkret CX-problem.",
-      "back": "Forelesningen spør hvorfor samme digitale design kan fungere forskjellig ved ulike kjøp. Begrunn designet med kundens oppgave og situasjon."
+      "front": "Explain context-dependent digital design and apply the concept to a specific CX problem.",
+      "back": "The lecture asks why the same digital design may work differently across purchases. Justify the design in relation to the customer's task and situation."
     },
     {
       "id": "digital-2",
       "topic": "digital",
-      "label": "Overgang til et menneske",
+      "label": "Handover to a human",
       "terms": [
         "menneske",
         "human",
         "overgang",
-        "handoff"
+        "handoff",
+        "handover to a human"
       ],
-      "lesson": "Workshop 1 ber om å avklare hva en avatar skal håndtere og når et menneske bør overta. Test en konkret interaksjon fremfor å anta at automatisering er bedre.",
-      "example": "La en kunde som ikke forstår et AI-forslag få en forståelig forklaring eller menneskelig hjelp. Dette er et eget øvingsforslag.",
+      "lesson": "Workshop 1 asks what an avatar should handle and when a human should take over. Test a specific interaction rather than assuming automation is better.",
+      "example": "Offer an understandable explanation or human assistance when a customer does not understand an AI suggestion. This is an original practice suggestion.",
       "source": {
         "id": "l12",
         "page": 102
       },
-      "front": "Forklar overgang til et menneske og bruk begrepet på et konkret CX-problem.",
-      "back": "Workshop 1 ber om å avklare hva en avatar skal håndtere og når et menneske bør overta. Test en konkret interaksjon fremfor å anta at automatisering er bedre."
+      "front": "Explain handover to a human and apply the concept to a specific CX problem.",
+      "back": "Workshop 1 asks what an avatar should handle and when a human should take over. Test a specific interaction rather than assuming automation is better."
     },
     {
       "id": "digital-3",
       "topic": "digital",
-      "label": "Fremtidsprototype",
+      "label": "Future prototype",
       "terms": [
         "prototype",
         "revers",
         "reverse",
-        "signal"
+        "signal",
+        "future prototype"
       ],
-      "lesson": "En prototype kan gjøre konsekvensene av en fremtidig tjeneste synlige. Forelesningen bruker en AI-agent som bytter leverandør og varer, med mulighet til å se eller reversere valget.",
-      "example": "Test hvordan kunden oppfatter agentens kjøpsvarsel og muligheten til å reversere det. Scenarioet gjelder en tenkt fremtid, ikke en påstand om dagens tjeneste.",
+      "lesson": "A prototype can make the consequences of a future service visible. The lecture uses an AI agent that changes suppliers and products, with the option to inspect or reverse the decision.",
+      "example": "Test how the customer understands the agent's purchase notification and the option to reverse it. This is a hypothetical future scenario, not a claim about a current service.",
       "source": {
         "id": "l12",
         "page": 103
       },
-      "front": "Forklar fremtidsprototype og bruk begrepet på et konkret CX-problem.",
-      "back": "En prototype kan gjøre konsekvensene av en fremtidig tjeneste synlige. Forelesningen bruker en AI-agent som bytter leverandør og varer, med mulighet til å se eller reversere valget."
+      "front": "Explain future prototype and apply the concept to a specific CX problem.",
+      "back": "A prototype can make the consequences of a future service visible. The lecture uses an AI agent that changes suppliers and products, with the option to inspect or reverse the decision."
     },
     {
       "id": "b2b-1",
@@ -1160,714 +1190,639 @@ export const DATA = {
         "verdi i bruk",
         "value in use"
       ],
-      "lesson": "Servitization innebærer en endring i evner og prosesser fra produktsalg mot integrerte produkt- og tjenestetilbud som støtter verdi i bruk.",
-      "example": "Fjernovervåking flytter oppmerksomhet fra maskinens egenskaper til hvordan den fungerer hos kunden.",
+      "lesson": "Servitization involves changing capabilities and processes from product sales towards integrated product-service offerings that support value-in-use.",
+      "example": "Remote monitoring shifts attention from the machine's features to how it operates at the customer's site.",
       "source": {
         "id": "l12",
         "page": 90
       },
-      "front": "Forklar servitization og bruk begrepet på et konkret CX-problem.",
-      "back": "Servitization innebærer en endring i evner og prosesser fra produktsalg mot integrerte produkt- og tjenestetilbud som støtter verdi i bruk."
+      "front": "Explain servitization and apply the concept to a specific CX problem.",
+      "back": "Servitization involves changing capabilities and processes from product sales towards integrated product-service offerings that support value-in-use."
     },
     {
       "id": "b2b-2",
       "topic": "b2b",
-      "label": "Produktstøtte versus driftsstøtte",
+      "label": "Product support versus operational support",
       "terms": [
         "ssp",
         "ssc",
         "drift",
         "operation",
         "oppetid",
-        "uptime"
+        "uptime",
+        "product support versus operational support"
       ],
-      "lesson": "Forelesningen skiller tjenester som støtter produktet, som vedlikehold, fra tjenester som støtter kundens operasjoner, som en oppetidsgaranti.",
-      "example": "En garanti om oppetid påvirker forventninger til leverandørens respons og ansvar utover et enkelt vedlikeholdsbesøk.",
+      "lesson": "The lecture distinguishes services supporting the product, such as maintenance, from services supporting customer operations, such as an uptime guarantee.",
+      "example": "An uptime guarantee changes expectations of supplier responsiveness and responsibility beyond a single maintenance visit.",
       "source": {
         "id": "l12",
         "page": 88
       },
-      "front": "Forklar produktstøtte versus driftsstøtte og bruk begrepet på et konkret CX-problem.",
-      "back": "Forelesningen skiller tjenester som støtter produktet, som vedlikehold, fra tjenester som støtter kundens operasjoner, som en oppetidsgaranti."
+      "front": "Explain product support versus operational support and apply the concept to a specific CX problem.",
+      "back": "The lecture distinguishes services supporting the product, such as maintenance, from services supporting customer operations, such as an uptime guarantee."
     },
     {
       "id": "b2b-3",
       "topic": "b2b",
-      "label": "Organisatoriske og økonomiske hinder",
+      "label": "Organisational and financial barriers",
       "terms": [
         "kostnad",
         "cost",
         "prising",
         "pricing",
         "motstand",
-        "resistance"
+        "resistance",
+        "organisational and financial barriers"
       ],
-      "lesson": "Potensielle fordeler er ikke sikre gevinster. Forelesningen peker på kostnader, prising, kundemotstand, manglende erfaring og en organisasjon som ikke er klar.",
-      "example": "Et digitalt varsel kan skape flere telefoner og dermed mer støttearbeid. Dette er en hypotese å teste i caset.",
+      "lesson": "Potential benefits are not guaranteed gains. The lecture highlights costs, pricing, customer resistance, lack of experience and organisational unreadiness.",
+      "example": "A digital alert may generate more phone calls and therefore more support work. This is a hypothesis to test in the case.",
       "source": {
         "id": "l12",
         "page": 94
       },
-      "front": "Forklar organisatoriske og økonomiske hinder og bruk begrepet på et konkret CX-problem.",
-      "back": "Potensielle fordeler er ikke sikre gevinster. Forelesningen peker på kostnader, prising, kundemotstand, manglende erfaring og en organisasjon som ikke er klar."
+      "front": "Explain organisational and financial barriers and apply the concept to a specific CX problem.",
+      "back": "Potential benefits are not guaranteed gains. The lecture highlights costs, pricing, customer resistance, lack of experience and organisational unreadiness."
     },
     {
       "id": "workshop-1",
       "topic": "workshop",
-      "label": "Opplevelsesmoduser",
+      "label": "Modes of experience",
       "terms": [
         "anticipated",
         "lived",
         "retrospective",
         "cumulative",
         "vicarious",
-        "retrospektiv"
+        "retrospektiv",
+        "modes of experience"
       ],
-      "lesson": "Forventet, levd, tilbakeblikkende, kumulativ og stedfortredende opplevelse kan undersøkes med forskjellige metoder. Velg data etter hva du vil forstå.",
-      "example": "Side 105 foreslår blant annet intervju før besøk, observasjon underveis og dagbøker eller gjentatte intervjuer over tid.",
+      "lesson": "Anticipated, lived, remembered, cumulative and vicarious experience can be investigated using different methods. Choose data according to what you want to understand.",
+      "example": "Page 105 suggests interviews before a visit, observation during it, and diaries or repeated interviews over time, among other methods.",
       "source": {
         "id": "l12",
         "page": 105
       },
-      "front": "Forklar opplevelsesmoduser og bruk begrepet på et konkret CX-problem.",
-      "back": "Forventet, levd, tilbakeblikkende, kumulativ og stedfortredende opplevelse kan undersøkes med forskjellige metoder. Velg data etter hva du vil forstå."
+      "front": "Explain modes of experience and apply the concept to a specific CX problem.",
+      "back": "Anticipated, lived, remembered, cumulative and vicarious experience can be investigated using different methods. Choose data according to what you want to understand."
     },
     {
       "id": "workshop-2",
       "topic": "workshop",
-      "label": "Cynefin og problemtype",
+      "label": "Cynefin and problem domains",
       "terms": [
         "cynefin",
         "synefin",
         "complex",
         "kompleks",
         "complicated",
-        "komplisert"
+        "komplisert",
+        "cynefin and problem domains"
       ],
-      "lesson": "I klare situasjoner kategoriserer man; i kompliserte analyserer man; i komplekse prøver man små tiltak og lærer av respons; i kaos stabiliserer man først. Ved uklarhet diagnostiseres situasjonen.",
-      "example": "Mange telefoner kan ha kjente tekniske årsaker eller emergente samspillsårsaker. Begrunn domenet med evidens, ikke med at problemet bare virker vanskelig.",
+      "lesson": "In clear situations, categorise; in complicated situations, analyse; in complex situations, try small interventions and learn from the response; in chaos, stabilise first. When the situation is unclear, diagnose it.",
+      "example": "Frequent phone calls may have known technical causes or emerging interaction effects. Justify the domain with evidence, not simply because the problem seems difficult.",
       "source": {
         "id": "l12",
         "page": 106
       },
-      "front": "Forklar cynefin og problemtype og bruk begrepet på et konkret CX-problem.",
-      "back": "I klare situasjoner kategoriserer man; i kompliserte analyserer man; i komplekse prøver man små tiltak og lærer av respons; i kaos stabiliserer man først. Ved uklarhet diagnostiseres situasjonen."
+      "front": "Explain cynefin and problem domains and apply the concept to a specific CX problem.",
+      "back": "In clear situations, categorise; in complicated situations, analyse; in complex situations, try small interventions and learn from the response; in chaos, stabilise first. When the situation is unclear, diagnose it."
     },
     {
       "id": "workshop-3",
       "topic": "workshop",
-      "label": "Læringsmål for en prototype",
+      "label": "Learning goals for a prototype",
       "terms": [
         "prototype",
         "hypotese",
         "hypothesis",
         "test",
-        "eksperiment"
+        "eksperiment",
+        "learning goals for a prototype"
       ],
-      "lesson": "Undersøk først hva du har observert, fått rapportert og tolket. Beskriv så en liten test eller prototype og hva du vil lære fra den.",
-      "example": "I fjernovervåkingscaset kan du teste et varsel med tydelig neste handling. Registrer forståelse og fortsatt behov for telefonkontakt.",
+      "lesson": "First distinguish what you observed, what was reported and what you inferred. Then describe a small test or prototype and what you want to learn from it.",
+      "example": "In the remote monitoring case, test an alert with a clear next action. Record understanding and the continuing need for phone contact.",
       "source": {
         "id": "l12",
         "page": 104
       },
-      "front": "Forklar læringsmål for en prototype og bruk begrepet på et konkret CX-problem.",
-      "back": "Undersøk først hva du har observert, fått rapportert og tolket. Beskriv så en liten test eller prototype og hva du vil lære fra den."
+      "front": "Explain learning goals for a prototype and apply the concept to a specific CX problem.",
+      "back": "First distinguish what you observed, what was reported and what you inferred. Then describe a small test or prototype and what you want to learn from it."
     }
   ],
   "questions": [
     {
       "id": "cx-q1",
       "topic": "cx",
-      "title": "Samme kafé, ulik opplevelse",
-      "case": "To kunder bruker samme selvbetjente kafé. En er på vei til et møte, den andre vil ha en rolig pause. Begge venter fem minutter.",
-      "prompt": "Forklar forskjellene med stimuli og kontekst. Skill CX fra tilfredshet og drøft hva kafeen kan påvirke.",
-      "outline": "Beskriv stimuli → ulike mål og forventninger → ulike responser. Begrunn to tiltak, og avgrens hva virksomheten kan kontrollere.",
+      "title": "Same café, different experience",
+      "case": "Two customers use the same self-service café. One is heading to a meeting; the other wants a relaxing break. Both wait five minutes.",
+      "prompt": "Explain the differences using stimuli and context. Distinguish CX from satisfaction and discuss what the café can influence.",
+      "outline": "Describe stimuli → different goals and expectations → different responses. Justify two interventions and define the limits of organisational control.",
       "concepts": [
         "cx-1",
         "cx-2",
         "cx-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 60
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "samme",
-        "kafé,",
-        "opplevelse"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "cx-q2",
       "topic": "cx",
-      "title": "Klinikkens nye innsjekking",
-      "case": "En klinikk innfører digital innsjekking. Ventetiden faller, men noen pasienter føler seg mer usikre.",
-      "prompt": "Analyser hvorfor raskere innsjekking ikke nødvendigvis gir en bedre opplevelse. Foreslå undersøkelser og to alternative tiltak.",
-      "outline": "Skill ytelse fra respons. Sammenlign kundekontekster, og test forståelig informasjon og menneskelig hjelp uten å anta at alle trenger det samme.",
+      "title": "The clinic's new check-in",
+      "case": "A clinic introduces digital check-in. Waiting times decrease, but some patients feel more uncertain.",
+      "prompt": "Analyse why faster check-in does not necessarily improve experience. Propose an investigation and two alternative interventions.",
+      "outline": "Distinguish performance from response. Compare customer contexts and test understandable information and human assistance without assuming everyone needs the same thing.",
       "concepts": [
         "cx-1",
         "cx-2",
         "cx-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 9
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "klinikkens",
-        "innsjekking"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "centric-q1",
       "topic": "centric",
-      "title": "Feedback uten forandring",
-      "case": "En butikkjede samler tilbakemeldinger hver uke. Teamene blir likevel belønnet utelukkende for månedlig salg.",
-      "prompt": "Bruk The Path to Customer Centricity. Identifiser to barrierer og begrunn ett ledelsestiltak for hver. Drøft hvilke kunder tiltakene skal hjelpe.",
-      "outline": "Koble salgsinsentiver og avdelingsstruktur til atferd. Foreslå både måleendring og samarbeid, med mulige kostnader og prioriteringer.",
+      "title": "Feedback without change",
+      "case": "A retail chain collects feedback every week. Teams are nevertheless rewarded exclusively for monthly sales.",
+      "prompt": "Apply The Path to Customer Centricity. Identify two barriers and justify a leadership intervention for each. Discuss which customers the interventions should help.",
+      "outline": "Connect sales incentives and departmental structure to behaviour. Propose changes to metrics and collaboration, considering costs and priorities.",
       "concepts": [
         "centric-1",
         "centric-2",
         "centric-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 60
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "feedback",
-        "forandring"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "centric-q2",
       "topic": "centric",
-      "title": "Bankens avdelingsgrenser",
-      "case": "En kunde må gjenta historien sin til tre avdelinger. Hver avdeling rapporterer kort behandlingstid.",
-      "prompt": "Utform en kundesentrert organisering. Sammenlign dagens måltall med alternativer, og drøft en mulig ulempe ved endringen.",
-      "outline": "Vis hvordan lokale mål kan skade helheten. Koble ansvar, informasjonsdeling og målgruppevalg til tiltak og vurder ressursbruken.",
+      "title": "The bank's departmental boundaries",
+      "case": "A customer repeats their story to three departments. Each department reports short handling times.",
+      "prompt": "Design a customer-centric organisation. Compare current metrics with alternatives and discuss a potential disadvantage of the change.",
+      "outline": "Show how local targets can harm the overall experience. Connect ownership, information sharing and target customer choices to interventions and assess resource use.",
       "concepts": [
         "centric-1",
         "centric-2",
         "centric-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 18
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "bankens",
-        "avdelingsgrenser"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "participation-q1",
       "topic": "participation",
-      "title": "Design din egen sekk",
-      "case": "En kunde designer en personlig sekk på nettet. Prosessen tar lang tid, og leveransen kan avvike fra forhåndsvisningen.",
-      "prompt": "Bruk IKEA-effekten og self-serving bias til å forklare verdsetting og fordeling av skyld eller ære. Anbefal utforming av kunderollen.",
-      "outline": "Drøft vellykket fullføring, skill produkt og bedrift, og begrunn støtte og tydelige forventninger.",
+      "title": "Design your own backpack",
+      "case": "A customer designs a personalised backpack online. The process takes a long time, and the delivered product may differ from the preview.",
+      "prompt": "Use the IKEA effect and self-serving bias to explain valuation and attribution of blame or credit. Recommend how to design the customer role.",
+      "outline": "Discuss successful completion, distinguish product from firm, and justify support and clear expectations.",
       "concepts": [
         "participation-1",
         "participation-2",
         "participation-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 60
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "design"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "participation-q2",
       "topic": "participation",
-      "title": "Selvbetjening med motstand",
-      "case": "Et reiseselskap lar kundene bygge pakkereiser selv. Noen blir stolte av resultatet, andre gir opp underveis.",
-      "prompt": "Sammenlign konsekvensene av deltakelse for de to gruppene. Foreslå en test av en forbedret kunderolle.",
-      "outline": "Analyser innsats, fullføring og ansvarstildeling. Sammenlign guidet og selvstendig løsning; undersøk opplevelse, frafall og resultat.",
+      "title": "Resistance to self-service",
+      "case": "A travel company lets customers assemble their own package holidays. Some are proud of the result; others give up.",
+      "prompt": "Compare the consequences of participation for the two groups. Propose a test of an improved customer role.",
+      "outline": "Analyse effort, completion and attribution of responsibility. Compare guided and independent approaches; investigate experience, dropout and outcomes.",
       "concepts": [
         "participation-1",
         "participation-2",
         "participation-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 25
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "selvbetjening",
-        "motstand"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "journey-q1",
       "topic": "journey",
-      "title": "Retur mellom app og butikk",
-      "case": "En kunde bestiller i appen og returnerer i butikk. Butikken finner ikke returgodkjenningen og henviser til kundeservice.",
-      "prompt": "Analyser reisen, aktørene og kanalovergangen. Begrunn to tiltak og drøft hva forhandleren kan kontrollere.",
-      "outline": "Kartlegg hendelser og informasjon på tvers av kanaler. Prioriter et brudd og begrunn hvordan løsningen støtter kundens mål.",
+      "title": "Returns between app and store",
+      "case": "A customer orders in the app and returns the purchase in a store. The store cannot find the return authorisation and refers the customer to customer service.",
+      "prompt": "Analyse the journey, actors and channel transition. Justify two interventions and discuss what the retailer can control.",
+      "outline": "Map events and information across channels. Prioritise a breakdown and explain how the solution supports the customer's goal.",
       "concepts": [
         "journey-1",
         "journey-2",
         "journey-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 33
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "retur",
-        "mellom",
-        "butikk"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "journey-q2",
       "topic": "journey",
-      "title": "Leveransen som endrer alt",
-      "case": "En nettbutikk får gode vurderinger av nettsiden, men mange klager etter levering fra en ekstern transportør.",
-      "prompt": "Forklar hvorfor nettsidens vurdering ikke er tilstrekkelig. Foreslå hvordan hele kundereisen kan undersøkes.",
-      "outline": "Inkluder etterkjøpsfasen og partneren. Skill observerte hendelser, rapporterte responser og egne antakelser.",
+      "title": "The delivery that changes everything",
+      "case": "An online retailer receives positive website ratings but many complaints after delivery by an external carrier.",
+      "prompt": "Explain why website ratings are insufficient. Propose how to investigate the entire customer journey.",
+      "outline": "Include the post-purchase phase and the partner. Distinguish observed events, reported responses and your own assumptions.",
       "concepts": [
         "journey-1",
         "journey-2",
         "journey-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 33
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "leveransen",
-        "endrer"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "tools-q1",
       "topic": "tools",
-      "title": "Pakken finnes ikke",
-      "case": "Sporingen sier klar til henting, men ansatte finner ikke pakken. Det er uklart hvor bruddet oppstår.",
-      "prompt": "Velg et analyseverktøy og beskriv konkret datainnsamling. Hva kan metoden avdekke, og hvilke slutninger kan den ikke støtte alene?",
-      "outline": "Begrunn metode, observer overgangen og skill fakta fra antakelser. Foreslå supplerende informasjon før du konkluderer om årsak.",
+      "title": "The parcel cannot be found",
+      "case": "Tracking says the parcel is ready for collection, but employees cannot find it. The point of failure is unclear.",
+      "prompt": "Select an analytical tool and describe specific data collection. What can the method uncover, and which conclusions can it not support on its own?",
+      "outline": "Justify the method, observe the transition and distinguish facts from assumptions. Propose additional information before concluding what caused the failure.",
       "concepts": [
         "tools-1",
         "tools-2",
         "tools-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 60
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "pakken",
-        "finnes"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "tools-q2",
       "topic": "tools",
-      "title": "Hotellets usynlige venting",
-      "case": "Gjester sier innsjekkingen er frustrerende, selv om gjennomsnittstiden er kort.",
-      "prompt": "Sammenlign to analyseverktøy. Utform en undersøkelse som skiller observerte hendelser fra kundens reaksjoner.",
-      "outline": "Gjennomsnitt skjuler variasjon. Kombiner observasjon med spørsmål om opplevelsen, og vær tydelig om datagrunnlag og begrensninger.",
+      "title": "The hotel's invisible waiting",
+      "case": "Guests describe check-in as frustrating even though the average time is short.",
+      "prompt": "Compare two analytical tools. Design an investigation that distinguishes observed events from customer responses.",
+      "outline": "Averages hide variation. Combine observation with questions about experience and be explicit about evidence and limitations.",
       "concepts": [
         "tools-1",
         "tools-2",
         "tools-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 39
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "hotellets",
-        "usynlige",
-        "venting"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "recovery-q1",
       "topic": "recovery",
-      "title": "To kunder, én pakkefeil",
-      "case": "En pakke er feilaktig merket klar. En kunde trenger den i dag. En annen har kjøpt et alternativ og vil ha refusjon.",
-      "prompt": "Begrunn forskjellige recovery-løsninger med preferanser. Beskriv hva du må avklare, og hvordan du følger opp begge kundene.",
-      "outline": "Koble kundens aktuelle mål til løsning. Drøft prioritering, kompensasjon og ønsket involvering uten å gjøre preferanser til faste personlighetstyper.",
+      "title": "Two customers, one parcel failure",
+      "case": "A parcel is incorrectly marked ready. One customer needs it today. Another has purchased an alternative and wants a refund.",
+      "prompt": "Justify different recovery solutions using preferences. Explain what you need to clarify and how you will follow up with both customers.",
+      "outline": "Connect the customer's current goal to the solution. Discuss priority, compensation and desired involvement without treating preferences as fixed personality types.",
       "concepts": [
         "recovery-1",
         "recovery-2",
         "recovery-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 60
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "kunder,",
-        "pakkefeil"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "recovery-q2",
       "topic": "recovery",
-      "title": "Rabatt som gjør vondt verre",
-      "case": "Et hotell gir samme rabatt til alle etter en dobbeltbooking. Noen vil ha rask ombooking, andre vil bli hørt.",
-      "prompt": "Evaluer standardløsningen og foreslå en differensiert recovery-prosess. Beskriv mulige begrensninger ved tiltakene.",
-      "outline": "Analyser preferanser og hele recovery-reisen. Vurder rettferdig ressursbruk, ansatte sitt handlingsrom og oppfølging.",
+      "title": "A discount that makes things worse",
+      "case": "A hotel offers everyone the same discount after double-booking. Some want fast rebooking; others want to be heard.",
+      "prompt": "Evaluate the standard solution and propose a differentiated recovery process. Describe potential limitations of your interventions.",
+      "outline": "Analyse preferences and the whole recovery journey. Consider fair resource allocation, employee discretion and follow-up.",
       "concepts": [
         "recovery-1",
         "recovery-2",
         "recovery-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 48
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "rabatt",
-        "vondt",
-        "verre"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "climate-q1",
       "topic": "climate",
-      "title": "Fra chatbot til menneske",
-      "case": "Kunder må forklare problemet på nytt når de går fra chatbot til kundesenter. Ansatte belønnes for korte samtaler.",
-      "prompt": "Bruk serviceklima til å forklare overgangen. Begrunn hvordan ledelse, systemstøtte og adaptiv atferd kan hjelpe.",
-      "outline": "Koble belønning til handling og kundens erfaring. Skill teknologiendring fra endringer i praksis og prioritering.",
+      "title": "From chatbot to human",
+      "case": "Customers repeat their problem when moving from a chatbot to the contact centre. Employees are rewarded for short calls.",
+      "prompt": "Use service climate to explain the transition. Justify how leadership, systems support and adaptive behaviour could help.",
+      "outline": "Connect rewards to actions and customer experience. Distinguish technology changes from changes in practice and priorities.",
       "concepts": [
         "climate-1",
         "climate-2",
         "climate-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 107
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "chatbot",
-        "menneske"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "climate-q2",
       "topic": "climate",
-      "title": "God kultur, dårlige verktøy",
-      "case": "En virksomhet sier kunden først, men frontlinjen mangler tilgang til ordrestatus og myndighet til å løse feil.",
-      "prompt": "Drøft hvorfor en positiv verdiuttalelse ikke er nok. Anbefal tiltak og hvordan du vil undersøke virkningen.",
-      "outline": "Undersøk faktisk støtte og belønning, ikke bare visjon. Koble myndighet og informasjon til konkrete kundeutfall.",
+      "title": "Good culture, poor tools",
+      "case": "A firm says customers come first, but frontline employees lack access to order status and authority to resolve failures.",
+      "prompt": "Discuss why a positive value statement is insufficient. Recommend interventions and explain how you would investigate their effects.",
+      "outline": "Investigate actual support and rewards, not just the vision. Connect authority and information to specific customer outcomes.",
       "concepts": [
         "climate-1",
         "climate-2",
         "climate-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 62
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "kultur,",
-        "dårlige",
-        "verktøy"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "outside-q1",
       "topic": "outside",
-      "title": "Ny app, samme frustrasjon",
-      "case": "Ledelsen feirer en ny app. Tilfredsheten er stabil, mens mange kunder fortsatt ringer for hjelp.",
-      "prompt": "Evaluer innovasjonen fra et outside-in-perspektiv. Skill tilfredshet og lojalitet og foreslå hva du vil spørre om og måle.",
-      "outline": "Undersøk kundens mål, faktiske bruk og friksjon. Unngå å tolke ett stabilt gjennomsnitt som bevis for suksess.",
+      "title": "New app, same frustration",
+      "case": "Management celebrates a new app. Satisfaction remains stable while many customers still call for help.",
+      "prompt": "Evaluate the innovation from an outside-in perspective. Distinguish satisfaction from loyalty and propose what to ask and measure.",
+      "outline": "Investigate customer goals, actual use and friction. Avoid interpreting a single stable average as proof of success.",
       "concepts": [
         "outside-1",
         "outside-2",
         "outside-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 67
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "samme",
-        "frustrasjon"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "outside-q2",
       "topic": "outside",
-      "title": "Kunder som liker, men forlater",
-      "case": "Et abonnement får gode tilfredshetssvar, men fornyelsesraten faller.",
-      "prompt": "Drøft mulige forklaringer uten å anta en årsak. Lag et undersøkelsesopplegg og knytt målene til kundens perspektiv.",
-      "outline": "Skill tilfredshet fra lojalitet, og bruk hypoteser om alternative forklaringer. Koble intervjuer til observerte valg.",
+      "title": "Customers who like it but leave",
+      "case": "A subscription service receives positive satisfaction responses, but renewal rates decline.",
+      "prompt": "Discuss possible explanations without assuming a cause. Design an investigation and connect its measures to the customer's perspective.",
+      "outline": "Distinguish satisfaction from loyalty and develop hypotheses about alternative explanations. Connect interviews to observed choices.",
       "concepts": [
         "outside-1",
         "outside-2",
         "outside-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 67
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "kunder",
-        "liker,",
-        "forlater"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "sustainability-q1",
       "topic": "sustainability",
-      "title": "Grønn levering blir valgt bort",
-      "case": "Kunder sier bærekraft er viktig, men velger ekspresslevering fremfor samordnet levering.",
-      "prompt": "Bruk outside-in til å formulere spørsmål til kundene. Hva må måles for å vurdere attraktivitet og den tilsiktede bærekraftseffekten?",
-      "outline": "Undersøk kundens situasjon og avveininger uten å kalle kunden irrasjonell. Skill intensjon, valg og miljøeffekt, og vurder flere dimensjoner.",
+      "title": "Green delivery loses out",
+      "case": "Customers say sustainability matters but choose express delivery over consolidated delivery.",
+      "prompt": "Use outside-in thinking to formulate customer questions. What must be measured to assess attractiveness and the intended sustainability effect?",
+      "outline": "Investigate the customer's situation and trade-offs without labelling the customer irrational. Separate intentions, choices and environmental impact, and consider multiple dimensions.",
       "concepts": [
         "sustainability-1",
         "sustainability-2",
         "sustainability-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 107
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "grønn",
-        "levering",
-        "valgt"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "sustainability-q2",
       "topic": "sustainability",
-      "title": "Deling som øker forbruket",
-      "case": "En verktøyplattform gjør det enklere å leie utstyr. Bruken øker, men det er uklart om nykjøp går ned.",
-      "prompt": "Drøft om løsningen er bærekraftig. Utform en undersøkelse av faktisk bruk og mulige utilsiktede effekter.",
-      "outline": "Avklar sammenligningsgrunnlag. Undersøk erstatning versus ekstra bruk, transport og sosiale og økonomiske konsekvenser.",
+      "title": "Sharing that increases consumption",
+      "case": "A tool-sharing platform makes renting equipment easier. Use increases, but it is unclear whether new purchases decrease.",
+      "prompt": "Discuss whether the solution is sustainable. Design an investigation of actual use and potential unintended effects.",
+      "outline": "Define the comparison baseline. Investigate substitution versus additional use, transport, and social and economic consequences.",
       "concepts": [
         "sustainability-1",
         "sustainability-2",
         "sustainability-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 73
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "deling",
-        "forbruket"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "digital-q1",
       "topic": "digital",
-      "title": "AI-agenten handler for deg",
-      "case": "En tenkt dagligvareagent bytter leverandør og erstatter tre varer for å spare penger. Kunden får et varsel etter kjøpet.",
-      "prompt": "Utform en prototype av kundens neste interaksjon. Drøft kontroll, informasjon, kanalovergang og når et menneske bør overta.",
-      "outline": "Ta utgangspunkt i side 103. Test forståelse og mulighet til å reversere, og skill observasjoner fra antakelser om tillit.",
+      "title": "An AI agent shops for you",
+      "case": "A hypothetical grocery agent switches suppliers and substitutes three items to save money. The customer receives a notification after purchase.",
+      "prompt": "Prototype the customer's next interaction. Discuss control, information, channel transitions and when a human should take over.",
+      "outline": "Start from page 103. Test understanding and reversibility, distinguishing observations from assumptions about trust.",
       "concepts": [
         "digital-1",
         "digital-2",
         "digital-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 85
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "ai-agenten",
-        "handler"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "digital-q2",
       "topic": "digital",
-      "title": "Robot i hotellresepsjonen",
-      "case": "Et hotell vurderer en avatar som første kontakt. Standardspørsmål er enkle, mens dobbeltbookinger og spesielle behov er vanskelige.",
-      "prompt": "Sammenlign automatisert og menneskelig håndtering. Beskriv en liten test som kan avklare grensen mellom dem.",
-      "outline": "Begrunn ut fra kundens situasjon. Prototyp en overgang og mål om kunden forstår hvem som hjelper og hva neste steg er.",
+      "title": "A robot at hotel reception",
+      "case": "A hotel is considering an avatar as the first point of contact. Standard questions are simple, but double-bookings and special needs are difficult.",
+      "prompt": "Compare automated and human handling. Describe a small test to clarify the boundary between them.",
+      "outline": "Justify your choices in relation to the customer's situation. Prototype a handover and assess whether the customer understands who is helping and what happens next.",
       "concepts": [
         "digital-1",
         "digital-2",
         "digital-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 85
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "robot",
-        "hotellresepsjonen"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "b2b-q1",
       "topic": "b2b",
-      "title": "Fjernovervåking og flere telefoner",
-      "case": "En utstyrsprodusent tilbyr overvåking for å forebygge havari. Operatører mottar varsler, men ringer før de handler.",
-      "prompt": "Forklar hvordan forventningene til leverandøren kan endres. Skill produkt- og driftsstøtte, og drøft hvorfor investeringen ikke nødvendigvis blir lønnsom.",
-      "outline": "Koble tilbudet til verdi i bruk, kundens operasjoner og leverandørens kapasitet. Formuler alternative forklaringer på telefonene.",
+      "title": "Remote monitoring and more phone calls",
+      "case": "An equipment manufacturer offers monitoring to prevent breakdowns. Operators receive alerts but call before acting.",
+      "prompt": "Explain how expectations of the supplier may change. Distinguish product support from operational support and discuss why the investment may not become profitable.",
+      "outline": "Connect the offering to value-in-use, customer operations and supplier capacity. Formulate alternative explanations for the calls.",
       "concepts": [
         "b2b-1",
         "b2b-2",
         "b2b-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 107
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "fjernovervåking",
-        "flere",
-        "telefoner"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "b2b-q2",
       "topic": "b2b",
-      "title": "Fra maskinsalg til oppetid",
-      "case": "En produsent vil selge oppetid fremfor bare maskiner. Selgerne belønnes fortsatt for antall solgte enheter.",
-      "prompt": "Analyser kunde- og leverandørperspektivet. Foreslå organisatoriske endringer og hvordan risiko og lønnsomhet kan undersøkes.",
-      "outline": "Drøft ansvar for drift, prising, kompetanse og insentiver. Unngå å anta at mer service automatisk gir høyere fortjeneste.",
+      "title": "From machine sales to uptime",
+      "case": "A manufacturer wants to sell uptime rather than just machines. Salespeople are still rewarded for units sold.",
+      "prompt": "Analyse customer and supplier perspectives. Propose organisational changes and explain how to investigate risk and profitability.",
+      "outline": "Discuss operational responsibility, pricing, capabilities and incentives. Do not assume that more service automatically means greater profit.",
       "concepts": [
         "b2b-1",
         "b2b-2",
         "b2b-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 88
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "maskinsalg",
-        "oppetid"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     },
     {
       "id": "workshop-q1",
       "topic": "workshop",
-      "title": "Hva betyr dette maskinvarselet?",
-      "case": "Operatører får et nytt digitalt maskinvarsel, men ringer leverandøren før de bestemmer hva de skal gjøre. Årsaken er ukjent.",
-      "prompt": "Bruk Cynefin til å begrunne undersøkelse eller test. Beskriv én interaksjon du vil prototype og hva du vil lære.",
-      "outline": "Skill observasjonen fra antatt usikkerhet. Begrunn et foreløpig domene, samle passende data og definer hva prototypen skal avklare.",
+      "title": "What does this machine alert mean?",
+      "case": "Operators receive a new digital machine alert but call the supplier before deciding what to do. The cause is unknown.",
+      "prompt": "Use Cynefin to justify an investigation or test. Describe one interaction to prototype and what you want to learn.",
+      "outline": "Separate observation from assumed uncertainty. Justify a provisional domain, collect suitable data and define what the prototype should clarify.",
       "concepts": [
         "workshop-1",
         "workshop-2",
         "workshop-3"
       ],
-      "difficulty": "Middels",
+      "difficulty": "Intermediate",
       "minutes": 30,
       "source": {
         "id": "l12",
         "page": 107
       },
-      "origin": "Bearbeidet forelesningseksempel",
-      "caseTerms": [
-        "betyr",
-        "dette",
-        "maskinvarselet?"
-      ]
+      "origin": "Adapted lecture example",
+      "caseTerms": []
     },
     {
       "id": "workshop-q2",
       "topic": "workshop",
-      "title": "Køen som kommer tilbake",
-      "case": "Et kundesenter endrer rutiner, men køer oppstår igjen på nye steder. Ansatte og kunder tilpasser atferden sin.",
-      "prompt": "Vurder alternative Cynefin-domener. Foreslå en undersøkelse og et avgrenset tiltak med klare læringsspørsmål.",
-      "outline": "Se etter interdependens og tilbakekobling før du velger kompleksitet. Skill analyse av kjente mekanismer fra utforskende utprøving.",
+      "title": "The queue that keeps returning",
+      "case": "A contact centre changes its procedures, but queues reappear elsewhere. Employees and customers adapt their behaviour.",
+      "prompt": "Consider alternative Cynefin domains. Propose an investigation and a bounded intervention with clear learning questions.",
+      "outline": "Look for interdependence and feedback before selecting complexity. Distinguish analysis of known mechanisms from exploratory experimentation.",
       "concepts": [
         "workshop-1",
         "workshop-2",
         "workshop-3"
       ],
-      "difficulty": "Krevende",
+      "difficulty": "Advanced",
       "minutes": 40,
       "source": {
         "id": "l12",
         "page": 104
       },
-      "origin": "Egenutviklet øvingscase",
-      "caseTerms": [
-        "kommer",
-        "tilbake"
-      ]
+      "origin": "Original practice case",
+      "caseTerms": []
     }
   ],
   "notes": [
-    "Forelesning 12 har 108 PDF-sider. PDF-metadata har gammel tittel GRA 6419: Service Marketing og forfatter Lervik-Olsen; synlig tittelside sier MST 0220, Hannah Snyder, Fall 2026. Innhold og synlig tittel brukes.",
-    "Side 4 bekrefter 3 timer og essay-liknende spørsmål. Antall oppgaver, vekting, karakterskala og hjelpemidler er ikke spesifisert der. Fire oppgaver i appens 3-timersmodus er et treningsvalg.",
-    "Side 5 inneholder læringsmål. Semesterets tematiske oppsummering følger på side 7–106; den står ikke samlet på side 5.",
-    "Side 107 nummererer scenarioet om fjernovervåking som 3 og selve spørsmålet som 4. De behandles som ett sammenhengende case. Skrivefeilen synefin normaliseres til Cynefin i appen.",
-    "Oppsummeringen har inkonsistent forelesningsnummerering og inside-out-overskrift på side 66. Appen organiserer etter tema og bruker outside-in fra pensumoversikten og spørsmålet på side 107.",
-    "Nguyen-artikkelen er publisert i 2012 (kontrollert PDF-forside), selv om oppsummeringsslide 57 viser 2010. Filen Session 6 har Fall 2027 på tittelsiden; dette er ikke brukt som bekreftelse på semester.",
-    "CXM_pensumbase_2026.zip og kopien fra tidligere chat var ikke tilgjengelige. Kildegrunnlaget er 39 PDF-er i lokalt Canvas-arkiv fra 18.10.2026, emnesidene, og ny forelesning 12. Dette er ikke en verifisert komplett pensumpakke.",
-    "Oppgaver, mini-leksjoner og rubrikk er egne treningsressurser. Ingen oppgaver utgis for å være tidligere eksamen eller offisiell fasit. Sidenumre viser PDF-sider, ikke nødvendigvis trykte artikkelsider."
+    "Lecture 12 has 108 PDF pages. Its metadata contains the old title GRA 6419: Service Marketing and author Lervik-Olsen; the visible title page says MST 0220, Hannah Snyder, Fall 2026. We use the content and visible title.",
+    "Page 4 confirms a three-hour exam with essay-like questions. It does not specify question count, weighting, grading scale or permitted aids. Four questions in this app is a training choice.",
+    "Page 5 contains learning objectives. The thematic semester summary follows on pages 7–106; it is not all on page 5.",
+    "Page 107 numbers the remote monitoring scenario as 3 and its question as 4. These are treated as one connected case. The typo synefin is normalised to Cynefin.",
+    "The summary has inconsistent lecture numbering and an inside-out heading on page 66. The app organises content by topic and uses outside-in from the syllabus and the question on page 107.",
+    "The Nguyen article was published in 2012 (checked on its PDF cover), although slide 57 says 2010. The Session 6 file says Fall 2027 on its title page; this is not used as confirmation of the semester.",
+    "CXM_pensumbase_2026.zip and the earlier chat copy were unavailable. Sources are 39 PDFs in the local Canvas archive dated 18 October 2026, course pages and the new Lecture 12. This is not a verified complete syllabus package.",
+    "Questions, mini-lessons and rubric are original practice resources. They are not presented as past exam questions or official answers. Page references are PDF pages, not necessarily printed article pages. English practice text is a translation; original source files remain unchanged."
   ]
 };

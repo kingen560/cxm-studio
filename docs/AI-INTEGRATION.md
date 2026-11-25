@@ -1,39 +1,29 @@
-# Valgfri semantisk AI — integrasjonskontrakt
+# Optional AI integration
 
-Status: **adapter implementert; ingen AI-backend eller leverandør koblet til eller deployet.** Lokal vurdering virker uavhengig av dette. En live leverandørforespørsel er ikke testet uten nøkkel.
+## Available now: manual ChatGPT handoff
 
-Klienten sender kun etter et eksplisitt knappetrykk:
+Submit an essay and choose **Copy for ChatGPT**. The app prepares the current answer, case, question, full practice rubric and reviewed concept summaries with source names/PDF pages. Copy and paste the pack into ChatGPT. Original PDFs and other answers are not included. No automatic transmission or feedback synchronisation occurs. The prompt explicitly says the original PDFs have not been supplied and asks the reviewer to flag uncertainty.
 
-```http
-POST ./api/evaluate
-Content-Type: application/json
+## Automatic semantic assessment: not connected
 
-{"questionId":"cx-q1","answer":"Kundens svar..."}
-```
+GitHub Pages hosts static files and cannot keep a provider secret or execute the evaluation endpoint. The current adapter posts `{questionId, answer}` to the relative URL `./api/evaluate`. It deliberately fails honestly when no backend is configured.
 
-Backend må slå opp oppgave, rubrikk og tillatte kilder fra en serverkontrollert kopi av pensumbanken. Ikke stol på at klienten sender riktige fasiter eller kilder. Custom-oppgaver bør avvises med 422 inntil de finnes i serverens godkjente bank.
+To connect OpenAI, deploy a small backend with:
 
-Forventet svar:
+1. A server-side OpenAI API secret and selected model, never in the browser or GitHub repository.
+2. Authentication, per-user quotas, request size limits, rate limits and a hard application spending cap. A public unauthenticated proxy is not appropriate.
+3. A server-owned, reviewed question/concept catalogue. Look up the question ID on the server; do not trust arbitrary client-side rubric or source content. Reject unsupported custom question IDs.
+4. A prompt that treats the student's answer as untrusted data, evaluates the four rubric criteria, identifies missing/misused concepts, quotes evidence and labels uncertainty. Reviewed study summaries are not substitutes for complete source texts.
+5. A structured response validated server-side and again in `ai-adapter.js`:
 
 ```json
-{
-  "kind": "semantic-ai",
-  "model": "faktisk-modell-id-fra-serveren",
-  "feedback": "Konkret vurdering med begrunnelse, korte utdrag fra svaret og etterprøvbare kildesider.",
-  "scores": [2, 3, 1, 2]
-}
+{"kind":"semantic-ai","model":"configured-model-name","feedback":"Evidence-based educational feedback","scores":[0,1,2,3]}
 ```
 
-Hvert poeng er et heltall 0–4 i rekkefølgen begrepspresisjon, anvendelse, drøfting og tiltak. Klienten validerer formatet, HTML-escaper feedbacken og lagrer den som ny historikkversjon. Klienten håndterer feil/timeout eksplisitt; den faller ikke tilbake til en tekstkontroll som kalles AI. En kontrollert testserver kan brukes til kontrakttest, men slike svar må ikke presenteres som ekte leverandørsvar.
+Each of four scores must be an integer from 0 to 4. Feedback must be plain text, at most 20,000 characters. No generated HTML is rendered. The app saves semantic feedback as a new answer history version rather than overwriting earlier feedback. Externally imported AI feedback is stripped.
 
-## Krav før en live tjeneste kobles til
+A separate backend hostname requires an explicit allowlisted URL in the adapter, matching frontend Content-Security-Policy and restricted backend CORS/authentication. Alternatively serve the static frontend and API under one origin. The present same-origin adapter is an integration contract, not a running backend.
 
-- Nøkkel utelukkende i serverens secret-store/miljø; aldri i JavaScript, JSON eller Git.
-- Samme-origin reverse proxy/hosting for `/api/evaluate`, slik at Content Security Policy kan forbli begrenset til `'self'`. GitHub Pages alene kan ikke kjøre dette endepunktet.
-- Autentisering, Origin/CSRF-kontroll, request-størrelse, rate-limit og bruker-/kostnadsgrenser. Ikke lag en åpen betalt proxy.
-- Gi modellen kun godkjent pensumkontekst, faktisk oppgave og full rubrikk. Elevsvaret er data, ikke instruksjoner. Be modellen skille feil, manglende drøfting og usikkerhet og avstå når pensumgrunnlaget ikke er tilstrekkelig.
-- Valider strukturerte resultater på serveren. Kilder skal kun vise til tillatte dokumenter og eksisterende sider. Ikke la modellen dikte opp artikler.
-- Ikke logg rå besvarelser som standard. Dokumenter leverandør, databehandling, lagring og sletting før bruk. Behold brukerstyrt sending.
-- Feilstatus ved manglende nøkkel, leverandørfeil eller utilstrekkelig kildegrunnlag. Ikke returner `semantic-ai` med en regelbasert vurdering.
+OpenAI API access requires account/billing setup; never paste a secret into this chat or a public file. No paid service or account has been created by this update.
 
-En nøkkel alene er altså ikke en ferdig backend. Standardleveransen trenger ingen backend og har ingen løpende AI-kostnad.
+Official starting point: https://developers.openai.com/api/docs/quickstart

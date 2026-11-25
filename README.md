@@ -1,31 +1,45 @@
 # CXM Studio — MST 0220
 
-**Åpne appen: https://kingen560.github.io/cxm-studio/**
+[Open the app](https://kingen560.github.io/cxm-studio/)
 
-Uoffisiell essay- og casebasert eksamenstrening for Customer Experience Management, høst 2026.
+Unofficial essay and case practice for Customer Experience Management, Fall 2026. The interface, authored questions, lessons, rubric and flashcards are in English. Original PDFs and your existing answers are not translated or modified.
 
-## Funksjoner
+## Practice
 
-24 essay-/caseoppgaver, 12 temaer og 36 begreper. Fri øving, tidsbegrenset fokusøkt og 3-timers eksamenssimulering. Autosparing, redigerbare svar med versjonshistorikk, kildebaserte mini-leksjoner, flashcards med spredt repetisjon, prøver fra læringspunkter, statistikk og eksport/import. Grunnappen fungerer uten nett etter første åpning.
+- 24 essay/case questions and 36 reviewed concepts across 12 topics.
+- Untimed practice, 15–120 minute focus sessions and a 180-minute simulation with four varied questions. Four questions is a training choice, not a verified exam structure.
+- Autosaved drafts, editable submitted answers, preserved version history, transparent rule-based text checks and separate rubric self-assessment.
+- Personal learning gaps, new tests from those gaps, mini-lessons, progress statistics and export/import.
 
-## Vurdering
+## Flashcards
 
-Lokal tilbakemelding er en eksplisitt regelbasert tekstkontroll, ikke AI eller sensorsensur. En separat rubrikk gir faglig egenvurdering. Ingen BI-karakter beregnes. Ekte AI krever en separat backend; se docs/AI-INTEGRATION.md. Ingen API-nøkkel finnes i klienten.
+96 cards are available immediately: 36 concept cards, 36 applications and 24 cases. Choose all, multiple study chapters, a source PDF, learning gaps or saved/reviewed cards. Unlimited practice shuffles each round and keeps going until you stop. Pause/resume preserves your exact position across reloads. Due-only review remains available. Ratings update a simple spaced-repetition schedule.
 
-## Kilder og privatliv
+Chapters are study groups linked to Lecture 12 PDF pages, not original PDF chapter numbering. The PDF filter uses the exact cited source. “All” means all reviewed cards, not exhaustive coverage of every page of the 40 source PDFs. PDFs without reviewed cards show zero. You can write custom question/answer cards, choose any registered PDF and a valid page, and include these cards in progress exports.
 
-Appen er forankret i tilgjengelig Canvas-materiale og forelesning 12 (108 PDF-sider). Side 4 bekrefter 3 timer og essay-liknende spørsmål. Fire oppgaver i appen er et treningsvalg, ikke bekreftet eksamensoppsett. Kildenotater finnes i appen og docs/source-audit.json. Den gamle pensum-ZIP-en var ikke tilgjengelig; kildegrunnlaget er ikke en verifisert komplett pensumpakke.
+## AI and ChatGPT
 
-Pensum-PDF-er er ikke publisert i dette repoet. Koble egne PDF-er til under Innstillinger; filidentitet kontrolleres med SHA-256. Nye filer kan registreres manuelt. Besvarelser og PDF-er lagres i din egen nettleser, ikke på GitHub. Eksporter progresjonen regelmessig.
+After submitting an answer, **Copy for ChatGPT** creates a review pack containing that answer, the question, rubric and reviewed summaries with source references. Paste it into ChatGPT or this chat. It does not send anything automatically, include original PDFs or synchronise feedback back into the app.
 
-## Lokal kjøring
+Automatic semantic feedback is not connected. The optional adapter expects a separately secured backend; see [integration notes](docs/AI-INTEGRATION.md). No API key belongs in this repository or the browser. Local text checks work without an AI service and are explicitly not grading.
 
-Klon repoet, kjør `python3 -m http.server 4173 --bind 127.0.0.1`, og åpne http://127.0.0.1:4173. Bruk HTTP, ikke dobbeltklikk på index.html.
+## Sources and privacy
 
-## Tester og publisering
+The sources are the available local Canvas archive and Lecture 12 (108 pages). Page 4 confirms three hours and essay-like questions. Source limitations are documented in the app. The previous syllabus ZIP was unavailable; this is not a verified complete syllabus package.
 
-Kjør `npm test` med Node 20+. Ingen npm-avhengigheter kreves. `npm run build` lager et separat dist-bygg. GitHub Pages publiserer denne versjonen direkte fra main / rotmappen, med .nojekyll. Test- og kontrollrapporten beskriver testene på den lokale prosjektpakken; PDF-hashtestene krever de lokale kildefilene.
+Course PDFs are excluded from the public repository. Connect your copies in Settings; exact known files are checked with SHA-256. Answers, PDFs and custom cards stay in your browser. Export regularly: clearing browser storage can delete progress. Existing Norwegian-era answers, custom questions and card schedules remain compatible.
 
-Ved endringer i appfilene, oppdater cacheversjonen i sw.js. Lukk gamle faner og åpne appen igjen for å aktivere ny versjon. Progresjonen beholdes.
+## Run and test
 
-Dette er et selvstendig treningsverktøy, ikke laget eller godkjent av BI. Se docs/RESEARCH.md for inspirasjonskilder.
+Requires Python 3 for a local server and Node 20+ for tests/build. No npm dependencies.
+
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1
+# Open http://127.0.0.1:4173
+npm test
+npm run build
+```
+
+`dist/` contains only the static app. The live GitHub Pages site deploys from `main` / root. Do not upload `course-files/` or personal progress exports. Increment the shell cache version in `sw.js` when changing app files. Close all old app tabs and reopen to activate an update; this preserves progress.
+
+This app is not made or approved by BI and does not provide authoritative examiner grading.
