@@ -1,0 +1,7 @@
+course-files/
+dist/
+node_modules/
+.DS_Store
+.env*
+*progress*.json
+*before-import*.json

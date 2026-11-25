@@ -1,0 +1,362 @@
+[
+  {
+    "id": "l12",
+    "title": "Forelesning 12 · Oppsummering og eksamen",
+    "filename": "MST0220_Lecture_12_2026.pdf",
+    "path": "course-files/lecture12.pdf",
+    "pages": 108,
+    "sha256": "449019da115cb3edbbdd75824ab37644309567be4048a5be77d82064252cfed6",
+    "status": "Tekst kontrollert; side 4, 5, 60 og 107 også visuelt kontrollert"
+  },
+  {
+    "id": "s0",
+    "title": "083210-2016-customer-journej-verhoef.pdf",
+    "filename": "083210-2016-customer-journej-verhoef.pdf",
+    "path": "course-files/source-0.pdf",
+    "pages": 29,
+    "sha256": "48d9634e59f6b019fd3d680bb0d21b4b5db31217efefaa9b9e4fc76a3bc66e14",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s1",
+    "title": "1-s2.0-S0007681320300057-main.pdf",
+    "filename": "1-s2.0-S0007681320300057-main.pdf",
+    "path": "course-files/source-1.pdf",
+    "pages": 11,
+    "sha256": "2642516849baed460d04ca1d1ddf28fa168c00632bee3dc2cefbd9676db627c2",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s2",
+    "title": "1-s2.0-S0148296317301364-main.pdf",
+    "filename": "1-s2.0-S0148296317301364-main.pdf",
+    "path": "course-files/source-2.pdf",
+    "pages": 12,
+    "sha256": "256c2e8a90639090718a828a0b9e97281edb428672e39c7c7b7a92a9a7f2efe8",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s3",
+    "title": "1-s2.0-S0148296322006853-main.pdf",
+    "filename": "1-s2.0-S0148296322006853-main.pdf",
+    "path": "course-files/source-3.pdf",
+    "pages": 15,
+    "sha256": "6937e3148f77dae4f9887dcc970a8f30868ca785837e20356071fd3bed4cf012",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s4",
+    "title": "1-s2.0-S0167487001000307-main.pdf",
+    "filename": "1-s2.0-S0167487001000307-main.pdf",
+    "path": "course-files/source-4.pdf",
+    "pages": 29,
+    "sha256": "e90ed90256311296f1024f63780c3703f3011a2de4905bf0d8beac85f2b6c0f4",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s5",
+    "title": "10-1108_JOSM-05-2018-0125.pdf",
+    "filename": "10-1108_JOSM-05-2018-0125.pdf",
+    "path": "course-files/source-5.pdf",
+    "pages": 24,
+    "sha256": "19f8c7f066587d6ec14888ccfa95ee555665f854c525feedd97aa9e31c0c914d",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s6",
+    "title": "2015-Modeling the Impact of Service Crises on Perceived Service Quality over Time.pdf",
+    "filename": "2015-Modeling the Impact of Service Crises on Perceived Service Quality over Time.pdf",
+    "path": "course-files/source-6.pdf",
+    "pages": 15,
+    "sha256": "92c61f5faf3d43f430d1b81775ba4542af576eecd11ce4a8a600fc0030cec659",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s7",
+    "title": "41166446.pdf",
+    "filename": "41166446.pdf",
+    "path": "course-files/source-7.pdf",
+    "pages": 31,
+    "sha256": "e932452975ad256a9ea370e04acac49ec2ab0725b6824103c6f1f18e4d281060",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s8",
+    "title": "Article 13.pdf",
+    "filename": "Article 13.pdf",
+    "path": "course-files/source-8.pdf",
+    "pages": 22,
+    "sha256": "e03bf4c3d9f214ccc853977fc30a32fd50b50c99b9fdf99708e79a21e5539888",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s9",
+    "title": "Article 14.pdf",
+    "filename": "Article 14.pdf",
+    "path": "course-files/source-9.pdf",
+    "pages": 14,
+    "sha256": "bd9a6d9286369d013512756ac33bef43de70976a0fada075d8a9d482eb8df08f",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s10",
+    "title": "Article 2.pdf",
+    "filename": "Article 2.pdf",
+    "path": "course-files/source-10.pdf",
+    "pages": 13,
+    "sha256": "07146a0a8b81bd27b4945c15d2d07dbedc426e673303e2023ea5105055f9a698",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s11",
+    "title": "Article 26.pdf",
+    "filename": "Article 26.pdf",
+    "path": "course-files/source-11.pdf",
+    "pages": 19,
+    "sha256": "38ac21d16f0c0a658107fca3de95aed90916e5949845b56758fd2876eaf2c837",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s12",
+    "title": "Article 27.pdf",
+    "filename": "Article 27.pdf",
+    "path": "course-files/source-12.pdf",
+    "pages": 18,
+    "sha256": "a2cae8cc55c4c4ab623d86966ecd9fdca1dbd85338a2174110e2b0696e14a3ef",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s13",
+    "title": "Brave new world.pdf",
+    "filename": "Brave new world.pdf",
+    "path": "course-files/source-13.pdf",
+    "pages": 25,
+    "sha256": "12b41de353082d69d6d7a08dd32b6a50b6b6c3a5007f47d9ea9475a31e4a2194",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s14",
+    "title": "Critical_service_logic_making_sense_of_v.pdf",
+    "filename": "Critical_service_logic_making_sense_of_v.pdf",
+    "path": "course-files/source-14.pdf",
+    "pages": 18,
+    "sha256": "4fd7f0cb5f0473bc1fa327da199eada114d0143ed9de1552aa701d70a127e245",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s15",
+    "title": "DeKeyser_et_al_2015.pdf",
+    "filename": "DeKeyser_et_al_2015.pdf",
+    "path": "course-files/source-15.pdf",
+    "pages": 48,
+    "sha256": "db92e6c9cc99c81e2afab2e011ac139e394558329670599016de2eb87014e144",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s16",
+    "title": "Eggert 2014.pdf",
+    "filename": "Eggert 2014.pdf",
+    "path": "course-files/source-16.pdf",
+    "pages": 17,
+    "sha256": "220df070c2220fb6ea4a1ab8c05c16adfa1892f2ff83e7b9f51249d106532980",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s17",
+    "title": "Innovation 2026 Findings, analysis and comments.pdf",
+    "filename": "Innovation 2026 Findings, analysis and comments.pdf",
+    "path": "course-files/source-17.pdf",
+    "pages": 24,
+    "sha256": "7be5edb08e39fd382e0b4dcb96ea0e973ea16c127c97e0f8ba6cae38e49c475e",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s18",
+    "title": "J Consum Psychol - 2011 - Norton - The IKEA effect  When labor leads to love.pdf",
+    "filename": "J Consum Psychol - 2011 - Norton - The IKEA effect  When labor leads to love.pdf",
+    "path": "course-files/source-18.pdf",
+    "pages": 8,
+    "sha256": "08576a21a774ead4841104f101b3a38e62418ec851d703cdfced64ff61ffb1c3",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s19",
+    "title": "Lecture 1 2026.pdf",
+    "filename": "Lecture 1 2026.pdf",
+    "path": "course-files/source-19.pdf",
+    "pages": 48,
+    "sha256": "3bc47f9f7457611b1fd6f168730b6274e1956065f2b37fafc1df7f9ba7cdb9f3",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s20",
+    "title": "Lecture 2 2026.pdf",
+    "filename": "Lecture 2 2026.pdf",
+    "path": "course-files/source-20.pdf",
+    "pages": 35,
+    "sha256": "7d5e0d2b9b75a198c701c2ea5461da2d9ade575cb910d2023d943b450224de19",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s21",
+    "title": "Lecture 3 2026.pdf",
+    "filename": "Lecture 3 2026.pdf",
+    "path": "course-files/source-21.pdf",
+    "pages": 35,
+    "sha256": "1634e5245886e220db50f2b395e564d2af418157e8928ea2a6547cc8510f54aa",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s22",
+    "title": "Lecture 4 2026.pdf",
+    "filename": "Lecture 4 2026.pdf",
+    "path": "course-files/source-22.pdf",
+    "pages": 34,
+    "sha256": "8d14e7cb9b08fbac452745bb2a620a6e7159362f6a9bf69accf1e705549b92a5",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s23",
+    "title": "Lecture 5 2026.pdf",
+    "filename": "Lecture 5 2026.pdf",
+    "path": "course-files/source-23.pdf",
+    "pages": 44,
+    "sha256": "5c4309e6d8548ede1af8c0c37555681dc7ba9eb1406ab21dea858b9b5181b3c9",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s24",
+    "title": "Lecture 7 2026.pdf",
+    "filename": "Lecture 7 2026.pdf",
+    "path": "course-files/source-24.pdf",
+    "pages": 37,
+    "sha256": "e8d3c7b088f777397fd4182cf6423fb7d3c8a5a0a1dfa45e7623807104c7fdf2",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s25",
+    "title": "Lecture 9 - Sustainability .pdf",
+    "filename": "Lecture 9 - Sustainability .pdf",
+    "path": "course-files/source-25.pdf",
+    "pages": 40,
+    "sha256": "bc29b5e4d3d601f039812fe7673a95ce16f662afffe03501dfbb7ded87f13d6f",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s26",
+    "title": "Matching service recovery solutions to customer recovery prefere.pdf",
+    "filename": "Matching service recovery solutions to customer recovery prefere.pdf",
+    "path": "course-files/source-26.pdf",
+    "pages": 27,
+    "sha256": "12ddf98df7989feded1e565f11a7ba7e5d2302cc224e487762cafa6e31344488",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s27",
+    "title": "Olivia And Kallenberg 2003.pdf",
+    "filename": "Olivia And Kallenberg 2003.pdf",
+    "path": "course-files/source-27.pdf",
+    "pages": 13,
+    "sha256": "b53078860a0c33362a8fd22e277eb60220c16cbec504700ade021a239e4a5993",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s28",
+    "title": "Ott et al 2020.pdf",
+    "filename": "Ott et al 2020.pdf",
+    "path": "course-files/source-28.pdf",
+    "pages": 23,
+    "sha256": "27dccf3f299e5c0be6e5e556f56047e12d2ae4931e3532044e825e4e68b6db66",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s29",
+    "title": "Service Recovery via Social Media.pdf",
+    "filename": "Service Recovery via Social Media.pdf",
+    "path": "course-files/source-29.pdf",
+    "pages": 17,
+    "sha256": "610e0aeb52efe3aea669d82dcf1cad94d1928795c1f0c29b24238f5265f46c91",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s30",
+    "title": "Service recovery 2019.pdf",
+    "filename": "Service recovery 2019.pdf",
+    "path": "course-files/source-30.pdf",
+    "pages": 17,
+    "sha256": "f09b15e6dfa5b95d1113a2361221db25bfd79037d2f13a9ae86866154c5841ed",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s31",
+    "title": "Session  6- Service Recovery 2026.pdf",
+    "filename": "Session  6- Service Recovery 2026.pdf",
+    "path": "course-files/source-31.pdf",
+    "pages": 45,
+    "sha256": "3742f68414d319317123a5fa84f23dfdf39ff528981d24baa52910572121ce49",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s32",
+    "title": "The Outside in Perspective October 6 2026fv.pdf",
+    "filename": "The Outside in Perspective October 6 2026fv.pdf",
+    "path": "course-files/source-32.pdf",
+    "pages": 57,
+    "sha256": "35634e16916a99a2e227faf121a4b01fa2f94d3c63a2f733811a4d073264c061",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s33",
+    "title": "Vargo and Lusch 2004.pdf",
+    "filename": "Vargo and Lusch 2004.pdf",
+    "path": "course-files/source-33.pdf",
+    "pages": 12,
+    "sha256": "f9651dc84d813512d7a830973f179d8c1f1fa2a935d2b80358279dc108dc3a31",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s34",
+    "title": "bendapudi-leone-2003-psychological-implications-of-customer-participation-in-co-production.pdf",
+    "filename": "bendapudi-leone-2003-psychological-implications-of-customer-participation-in-co-production.pdf",
+    "path": "course-files/source-34.pdf",
+    "pages": 15,
+    "sha256": "5eddf0ef8e48c802cea45dc94d82a2c04875aa774222ce407ca6ecb9fe6fb413",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s35",
+    "title": "blut-et-al-2019-the-dark-side-of-customer-participation-when-customer-participation-in-service-co-development-leads-to (1).pdf",
+    "filename": "blut-et-al-2019-the-dark-side-of-customer-participation-when-customer-participation-in-service-co-development-leads-to (1).pdf",
+    "path": "course-files/source-35.pdf",
+    "pages": 18,
+    "sha256": "0f515804db5cf4e9e49bba696d853d54378424886edf212960e5cda929264b49",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s36",
+    "title": "radm.12648.pdf",
+    "filename": "radm.12648.pdf",
+    "path": "course-files/source-36.pdf",
+    "pages": 14,
+    "sha256": "4bb3bfe693da4b5d19715a52ee417a13301ebcdad005a39f787081982f044003",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s37",
+    "title": "s11747-017-0524-y.pdf",
+    "filename": "s11747-017-0524-y.pdf",
+    "path": "course-files/source-37.pdf",
+    "pages": 22,
+    "sha256": "752771068535119f7e8efd6197ab73c51e80c1a39482afae53e0173028ea83f5",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  },
+  {
+    "id": "s38",
+    "title": "s11747-019-00718-x (1).pdf",
+    "filename": "s11747-019-00718-x (1).pdf",
+    "path": "course-files/source-38.pdf",
+    "pages": 19,
+    "sha256": "0d4b44970ee84c7adad533a4743e06b7a44691eb38aaaa53097215da456d4511",
+    "status": "Inventert; tematisk kontroll der oppgaver henviser til konkrete sider"
+  }
+]
