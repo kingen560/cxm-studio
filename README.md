@@ -13,7 +13,7 @@ Unofficial essay and case practice for Customer Experience Management, Fall 2026
 
 ## Flashcards
 
-72 focused cards are available immediately: 36 recall and 36 short applications. Choose by study chapter, PDF, card type, essay gaps, latest missed or partial rating, or saved cards. Unlimited practice mixes topics each round and keeps going until you stop. Pause/resume preserves your exact position across reloads. Due-only review remains available. Ratings update a simple spaced-repetition schedule.
+The default deck has 67 theory cards covering definitions, differences, models and dimensions. Another 36 short applications are available as an optional deck. Choose by study chapter, PDF, card type, essay gaps, latest missed or partial rating, or saved cards. Unlimited practice mixes topics each round and keeps going until you stop. Pause/resume preserves your exact position across reloads. My theory mistakes brings together cards most recently rated Missed or Partial. A later successful recall removes the card from that list. Due-only review remains available. Ratings update a simple spaced-repetition schedule.
 
 Chapters are study groups linked to Lecture 12 PDF pages, not original PDF chapter numbering. The PDF filter uses the exact cited source. “All” means all reviewed cards, not exhaustive coverage of every page of the 40 source PDFs. PDFs without reviewed cards show zero. You can write custom question/answer cards, choose any registered PDF and a valid page, and include these cards in progress exports.
 

@@ -1,25 +1,40 @@
-import {CARD_PROMPTS} from './practice-bank.js';
+import {CARD_PROMPTS, THEORY_CARDS} from './practice-bank.js';
+
+export const THEORY_KINDS = ['Definitions', 'Differences', 'Models and dimensions'];
+
+const differences = new Set([
+ 'cx-3', 'journey-2', 'tools-2', 'tools-3', 'climate-3', 'outside-2',
+ 'b2b-2', 'workshop-1', 'workshop-2'
+]);
+const models = new Set(['sustainability-1']);
 
 export function cardBank(data, state = {}) {
  const authored = data.concepts.flatMap(concept => {
   const [recall, answer, scenario, explanation] = CARD_PROMPTS[concept.id];
   const shared = {conceptId:concept.id, topic:concept.topic, source:concept.source};
+  const kind = differences.has(concept.id) ? 'Differences' : models.has(concept.id) ? 'Models and dimensions' : 'Definitions';
+  if (concept.id === 'tools-2') shared.source = {id:'s7', page:8};
   return [
-   {...shared, id:concept.id, kind:'Recall', front:recall, back:answer},
+   {...shared, id:concept.id, kind, front:recall, back:answer},
    {...shared, id:concept.id+'-application', kind:'Apply', front:scenario, back:explanation}
   ];
  });
- return [...authored, ...(state.customCards || [])];
+ return [...THEORY_CARDS, ...authored, ...(state.customCards || [])];
+}
+
+export function latestMisses(reviews = []) {
+ const latest = new Map(reviews.map(review => [review.id, review.rating]));
+ return new Map([...latest].filter(([, rating]) => rating === 'again' || rating === 'hard'));
 }
 
 export function filterCards(cards, {topics=[], source='all', scope='all', kind='all'} = {}, state = {}, weak = []) {
- const latestRatings = new Map((state.reviews || []).map(review => [review.id, review.rating]));
+ const misses = scope === 'missed' ? latestMisses(state.reviews) : null;
  return cards.filter(card =>
   (!topics.length || topics.includes(card.topic)) &&
   (source === 'all' || card.source.id === source) &&
-  (kind === 'all' || card.kind === kind) &&
+  (kind === 'all' || (kind === 'theory' ? THEORY_KINDS.includes(card.kind) : card.kind === kind)) &&
   (scope !== 'weak' || weak.includes(card.conceptId)) &&
-  (scope !== 'missed' || ['again', 'hard'].includes(latestRatings.get(card.id))) &&
+  (!misses || misses.has(card.id)) &&
   (scope !== 'saved' || Object.hasOwn(state.cards || {}, card.id))
  );
 }

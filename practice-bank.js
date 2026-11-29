@@ -770,8 +770,8 @@ export const CASES = [
 
 export const CARD_PROMPTS = {
   "cx-1": [
-    "What counts as a stimulus in a service encounter?",
-    "A cue the customer encounters, such as an interface, a message or a staff action.",
+    "What is an experience stimulus?",
+    "A cue the customer encounters, such as a message, interface, staff action or physical environment.",
     "A clinic adds an animated arrow to its check-in screen. Which part is the stimulus?",
     "The animated arrow is the stimulus. Confusion or relief would be a customer response."
   ],
@@ -849,7 +849,7 @@ export const CARD_PROMPTS = {
   ],
   "tools-2": [
     "When is a service blueprint more useful than a customer journey map?",
-    "When you need to trace customer-facing problems to backstage work, dependencies or support processes.",
+    "A journey map shows the journey from the customer’s perspective. A service blueprint also maps the visible, backstage and support processes that deliver it.",
     "An admission QR code is generated correctly but gate access fails after nightly synchronisation. Which tool best traces the underlying handoff?",
     "A service blueprint can connect the gate interaction to the backstage synchronisation process."
   ],
@@ -915,7 +915,7 @@ export const CARD_PROMPTS = {
   ],
   "sustainability-1": [
     "Which three dimensions can an evaluation of sustainability consider?",
-    "Environmental, social and economic or financial dimensions.",
+    "Environmental, social and economic (financial).",
     "A refill scheme cuts container purchases but excludes people who cannot carry glass. Which additional sustainability dimension is implicated?",
     "Social sustainability, including accessibility and inclusion."
   ],
@@ -986,3 +986,379 @@ export const CARD_PROMPTS = {
     "Whether visitors use the notice to complete the next check-in step without needing help."
   ]
 };
+
+// Short syllabus questions for retrieval before case practice.
+export const THEORY_CARDS = [
+  {
+    "id": "theory-01",
+    "topic": "cx",
+    "conceptId": "cx-1",
+    "kind": "Definitions",
+    "front": "What is customer experience (CX)?",
+    "back": "A customer's spontaneous responses and reactions to stimuli. These can include thoughts, feelings, sensations and behaviour.",
+    "source": {
+      "id": "l12",
+      "page": 9
+    }
+  },
+  {
+    "id": "theory-02",
+    "topic": "cx",
+    "conceptId": "cx-2",
+    "kind": "Differences",
+    "front": "What is the difference between a service stimulus and customer context?",
+    "back": "A stimulus is a cue the customer encounters. Context is what the customer brings to that encounter, such as goals, expectations or prior experience.",
+    "source": {
+      "id": "l12",
+      "page": 11
+    }
+  },
+  {
+    "id": "theory-03",
+    "topic": "cx",
+    "conceptId": "cx-3",
+    "kind": "Differences",
+    "front": "What is the difference between perceived service quality and customer satisfaction?",
+    "back": "Perceived service quality is a judgement of service excellence against expected quality. Satisfaction is a judgement of how well consumption fulfilled the customer's needs or expectations.",
+    "source": {
+      "id": "l12",
+      "page": 68
+    }
+  },
+  {
+    "id": "theory-04",
+    "topic": "centric",
+    "conceptId": "centric-3",
+    "kind": "Differences",
+    "front": "What is the difference between a product-centric and a customer-centric approach?",
+    "back": "Product centricity starts with the offering and its sales. Customer centricity starts with a target customer's needs and designs an offering to serve them.",
+    "source": {
+      "id": "l12",
+      "page": 19
+    }
+  },
+  {
+    "id": "theory-05",
+    "topic": "centric",
+    "conceptId": "centric-1",
+    "kind": "Models and dimensions",
+    "front": "What four organisational barriers does the Path to Customer Centricity identify?",
+    "back": "Culture, structure, processes and financial metrics.",
+    "source": {
+      "id": "s10",
+      "page": 2
+    }
+  },
+  {
+    "id": "theory-06",
+    "topic": "centric",
+    "conceptId": "centric-2",
+    "kind": "Models and dimensions",
+    "front": "What four actions support a transition to customer centricity in Shah et al.'s framework?",
+    "back": "Leadership commitment, organisational realignment, systems and process support, and revised financial metrics.",
+    "source": {
+      "id": "s10",
+      "page": 2
+    }
+  },
+  {
+    "id": "theory-07",
+    "topic": "participation",
+    "conceptId": "participation-1",
+    "kind": "Definitions",
+    "front": "What is the IKEA effect?",
+    "back": "People can value an item more when they helped make it. Successful completion is an important condition.",
+    "source": {
+      "id": "s18",
+      "page": 1
+    }
+  },
+  {
+    "id": "theory-08",
+    "topic": "participation",
+    "conceptId": "participation-2",
+    "kind": "Differences",
+    "front": "What is the difference between the IKEA effect and self-serving bias?",
+    "back": "The IKEA effect concerns the value people place on what they make. Self-serving bias concerns how they assign credit for success and blame for failure.",
+    "source": {
+      "id": "l12",
+      "page": 30
+    }
+  },
+  {
+    "id": "theory-09",
+    "topic": "participation",
+    "conceptId": "participation-3",
+    "kind": "Differences",
+    "front": "What is the difference between customer participation in service design and in service delivery?",
+    "back": "In design, the customer helps shape what the service will offer. In delivery, the customer contributes effort or information to producing or receiving the service.",
+    "source": {
+      "id": "l12",
+      "page": 25
+    }
+  },
+  {
+    "id": "theory-10",
+    "topic": "journey",
+    "conceptId": "journey-1",
+    "kind": "Differences",
+    "front": "What is the difference between a touchpoint and a customer journey?",
+    "back": "A touchpoint is one interaction or contact. A journey connects multiple encounters, actors and touchpoints over time.",
+    "source": {
+      "id": "l12",
+      "page": 34
+    }
+  },
+  {
+    "id": "theory-11",
+    "topic": "journey",
+    "conceptId": "journey-1",
+    "kind": "Models and dimensions",
+    "front": "What are the three broad phases around the core service encounter?",
+    "back": "Pre-core encounter, core encounter and post-core encounter.",
+    "source": {
+      "id": "s2",
+      "page": 1
+    }
+  },
+  {
+    "id": "theory-12",
+    "topic": "journey",
+    "conceptId": "journey-3",
+    "kind": "Definitions",
+    "front": "What does omnichannel mean for the customer?",
+    "back": "The service connects its channels so the customer can move between them without losing information or progress.",
+    "source": {
+      "id": "l12",
+      "page": 86
+    }
+  },
+  {
+    "id": "theory-13",
+    "topic": "tools",
+    "conceptId": "tools-2",
+    "kind": "Definitions",
+    "front": "What is a service blueprint used for?",
+    "back": "To map customer actions and the visible, backstage and support processes that deliver the service.",
+    "source": {
+      "id": "s7",
+      "page": 8
+    }
+  },
+  {
+    "id": "theory-14",
+    "topic": "tools",
+    "conceptId": "tools-2",
+    "kind": "Differences",
+    "front": "In a service blueprint, what is the difference between frontstage and backstage actions?",
+    "back": "Frontstage actions are visible to customers. Backstage actions support delivery outside the customer's view. The line of visibility separates them.",
+    "source": {
+      "id": "s7",
+      "page": 8
+    }
+  },
+  {
+    "id": "theory-15",
+    "topic": "tools",
+    "conceptId": "tools-1",
+    "kind": "Models and dimensions",
+    "front": "Which five service quality dimensions can mystery shopping investigate?",
+    "back": "Tangibles, reliability, responsiveness, assurance and empathy.",
+    "source": {
+      "id": "l12",
+      "page": 43
+    }
+  },
+  {
+    "id": "theory-16",
+    "topic": "tools",
+    "conceptId": "tools-3",
+    "kind": "Differences",
+    "front": "What is the difference between observed behaviour and reported experience?",
+    "back": "Observed behaviour is what the researcher sees the customer do. Reported experience is what the customer says they experienced.",
+    "source": {
+      "id": "l12",
+      "page": 104
+    }
+  },
+  {
+    "id": "theory-17",
+    "topic": "recovery",
+    "conceptId": "recovery-1",
+    "kind": "Definitions",
+    "front": "What is service recovery?",
+    "back": "Actions an organisation takes in response to a service failure.",
+    "source": {
+      "id": "l12",
+      "page": 48
+    }
+  },
+  {
+    "id": "theory-18",
+    "topic": "recovery",
+    "conceptId": "recovery-1",
+    "kind": "Differences",
+    "front": "What is the difference between contractual, relational and interactive recovery preferences?",
+    "back": "Contractual focuses on the tangible remedy. Relational focuses on tailored or prioritised treatment. Interactive focuses on the recovery process and the customer's role in it.",
+    "source": {
+      "id": "l12",
+      "page": 57
+    }
+  },
+  {
+    "id": "theory-19",
+    "topic": "recovery",
+    "conceptId": "recovery-3",
+    "kind": "Models and dimensions",
+    "front": "What are the three phases of the service recovery journey?",
+    "back": "Pre-recovery, recovery and post-recovery.",
+    "source": {
+      "id": "l12",
+      "page": 54
+    }
+  },
+  {
+    "id": "theory-20",
+    "topic": "climate",
+    "conceptId": "climate-1",
+    "kind": "Definitions",
+    "front": "What is service climate?",
+    "back": "Employees' shared perceptions of what the organisation expects, supports and rewards in relation to service quality.",
+    "source": {
+      "id": "s11",
+      "page": 2
+    }
+  },
+  {
+    "id": "theory-21",
+    "topic": "climate",
+    "conceptId": "climate-1",
+    "kind": "Differences",
+    "front": "What is the difference between service climate and individual job satisfaction?",
+    "back": "Service climate is a shared perception of organisational priorities and support for service. Job satisfaction is an employee's evaluation of their own job.",
+    "source": {
+      "id": "s11",
+      "page": 2
+    }
+  },
+  {
+    "id": "theory-22",
+    "topic": "outside",
+    "conceptId": "outside-2",
+    "kind": "Differences",
+    "front": "What is the difference between customer satisfaction and customer loyalty?",
+    "back": "Satisfaction is a judgement of fulfilment. Loyalty is an enduring commitment to choose the same provider again, even when alternatives are available.",
+    "source": {
+      "id": "l12",
+      "page": 68
+    }
+  },
+  {
+    "id": "theory-23",
+    "topic": "outside",
+    "conceptId": "outside-1",
+    "kind": "Differences",
+    "front": "What is the difference between an outside-in and an inside-out evaluation of innovation?",
+    "back": "Outside-in starts from how customers experience and value the change. Inside-out starts from what the firm intended, built or achieved internally.",
+    "source": {
+      "id": "l12",
+      "page": 67
+    }
+  },
+  {
+    "id": "theory-24",
+    "topic": "sustainability",
+    "conceptId": "sustainability-1",
+    "kind": "Differences",
+    "front": "What is the difference between environmental and social sustainability?",
+    "back": "Environmental sustainability concerns impacts on the natural environment. Social sustainability concerns effects on people, such as accessibility and fair participation.",
+    "source": {
+      "id": "l12",
+      "page": 73
+    }
+  },
+  {
+    "id": "theory-25",
+    "topic": "sustainability",
+    "conceptId": "sustainability-3",
+    "kind": "Differences",
+    "front": "What is the difference between uptake and environmental impact?",
+    "back": "Uptake counts who chooses or uses an option. Environmental impact depends on how actual use changes outcomes such as resource use or emissions.",
+    "source": {
+      "id": "l12",
+      "page": 75
+    }
+  },
+  {
+    "id": "theory-26",
+    "topic": "digital",
+    "conceptId": "digital-2",
+    "kind": "Definitions",
+    "front": "What is the purpose of prototyping an avatar-to-human handover?",
+    "back": "To see where automated handling should end and how the customer and employee experience the transfer.",
+    "source": {
+      "id": "l12",
+      "page": 102
+    }
+  },
+  {
+    "id": "theory-27",
+    "topic": "b2b",
+    "conceptId": "b2b-1",
+    "kind": "Differences",
+    "front": "What is the difference between selling a product and selling a product-service system?",
+    "back": "A product sale provides the asset. A product-service system integrates the asset with services that support value in use.",
+    "source": {
+      "id": "l12",
+      "page": 90
+    }
+  },
+  {
+    "id": "theory-28",
+    "topic": "b2b",
+    "conceptId": "b2b-2",
+    "kind": "Differences",
+    "front": "What is the difference between maintenance and an uptime guarantee in servitization?",
+    "back": "Maintenance supports the asset. An uptime guarantee commits the supplier to an operational outcome under the contract.",
+    "source": {
+      "id": "l12",
+      "page": 88
+    }
+  },
+  {
+    "id": "theory-29",
+    "topic": "workshop",
+    "conceptId": "workshop-1",
+    "kind": "Models and dimensions",
+    "front": "What are the five modes of experience in the course framework?",
+    "back": "Anticipated, lived, retrospective, cumulative and vicarious.",
+    "source": {
+      "id": "l12",
+      "page": 105
+    }
+  },
+  {
+    "id": "theory-30",
+    "topic": "workshop",
+    "conceptId": "workshop-1",
+    "kind": "Differences",
+    "front": "What is the difference between vicarious and retrospective experience?",
+    "back": "Vicarious experience comes from encountering someone else's experience, such as through a review. Retrospective experience is how you remember and interpret your own earlier encounter.",
+    "source": {
+      "id": "l12",
+      "page": 105
+    }
+  },
+  {
+    "id": "theory-31",
+    "topic": "workshop",
+    "conceptId": "workshop-2",
+    "kind": "Models and dimensions",
+    "front": "What response does Cynefin recommend in a complex situation?",
+    "back": "Probe, sense, respond. Try a bounded intervention, observe what emerges and adapt the response.",
+    "source": {
+      "id": "l12",
+      "page": 106
+    }
+  }
+];

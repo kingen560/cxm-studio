@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {DATA} from '../data.js';
 import {CASES} from '../practice-bank.js';
-import {cardBank, filterCards, interleaveCards, reviewPack} from '../flashcards.js';
+import {cardBank, filterCards, interleaveCards, reviewPack, THEORY_KINDS} from '../flashcards.js';
 import {buildMockExam, createSession, freshState, RUBRIC, schedule, scheduleReview, submitEntry, validateImport, weakConcepts} from '../engine.js';
 
 test('New cases have standalone prompts, criteria and checked source ranges', () => {
@@ -70,9 +70,22 @@ test('Mixed decks interleave; missed scope follows latest rating; extra successe
  assert.ok(queue.slice(1).every((id,i)=>byId.get(id).topic!==byId.get(queue[i]).topic));
  const state=freshState();
  state.reviews=[{id:'cx-1',rating:'again'},{id:'cx-2',rating:'hard'},{id:'cx-1',rating:'good'}];
- assert.deepEqual(filterCards(cards,{scope:'missed',kind:'Recall'},state).map(c=>c.id),['cx-2']);
+ assert.deepEqual(filterCards(cards,{scope:'missed',kind:'theory'},state).map(c=>c.id),['cx-2']);
  const first=scheduleReview(null,'good',100);
  assert.equal(scheduleReview(first,'easy',200).due,first.due);
  assert.ok(scheduleReview(first,'again',200).due < first.due);
  assert.equal(scheduleReview(first,'good',first.due).interval,2);
+});
+
+test('The theory preset excludes practice scenarios and includes every core topic', () => {
+ const theory=filterCards(cardBank(DATA),{kind:'theory'});
+ assert.equal(theory.length,67);
+ assert.equal(new Set(theory.map(card=>card.topic)).size,12);
+ for(const kind of THEORY_KINDS) assert.ok(theory.some(card=>card.kind===kind));
+ assert.ok(theory.some(card=>card.front==='What is customer experience (CX)?'));
+ const state=freshState();
+ state.reviews=[{id:'theory-01',rating:'again'},{id:'cx-1-application',rating:'again'},{id:'theory-02',rating:'hard'}];
+ assert.deepEqual(filterCards(cardBank(DATA),{kind:'theory',scope:'missed'},state).map(c=>c.id),['theory-01','theory-02']);
+ state.reviews.push({id:'theory-01',rating:'good'});
+ assert.deepEqual(filterCards(cardBank(DATA),{kind:'theory',scope:'missed'},state).map(c=>c.id),['theory-02']);
 });
