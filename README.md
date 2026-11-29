@@ -6,22 +6,24 @@ Unofficial essay and case practice for Customer Experience Management, Fall 2026
 
 ## Practice
 
-- 24 essay/case questions and 36 reviewed concepts across 12 topics.
-- Untimed practice, 15–120 minute focus sessions and a 180-minute simulation with four varied questions. Four questions is a training choice, not a verified exam structure.
-- Autosaved drafts, editable submitted answers, preserved version history, transparent rule-based text checks and separate rubric self-assessment.
+- 28 original essay/case questions and 36 reviewed concepts across 12 topics.
+- Untimed practice, 15–120 minute focus sessions and a 180-minute simulation with four varied questions. The four tasks target diagnosis, design, evaluation and synthesis. Their suggested writing times total 165 minutes, leaving 15 minutes for planning and review. This is a practice structure.
+- Autosaved drafts, editable submitted answers, preserved version history, case-specific review criteria and rubric self-assessment.
 - Personal learning gaps, new tests from those gaps, mini-lessons, progress statistics and export/import.
 
 ## Flashcards
 
-96 cards are available immediately: 36 concept cards, 36 applications and 24 cases. Choose all, multiple study chapters, a source PDF, learning gaps or saved/reviewed cards. Unlimited practice shuffles each round and keeps going until you stop. Pause/resume preserves your exact position across reloads. Due-only review remains available. Ratings update a simple spaced-repetition schedule.
+72 focused cards are available immediately: 36 recall and 36 short applications. Choose by study chapter, PDF, card type, essay gaps, latest missed or partial rating, or saved cards. Unlimited practice mixes topics each round and keeps going until you stop. Pause/resume preserves your exact position across reloads. Due-only review remains available. Ratings update a simple spaced-repetition schedule.
 
 Chapters are study groups linked to Lecture 12 PDF pages, not original PDF chapter numbering. The PDF filter uses the exact cited source. “All” means all reviewed cards, not exhaustive coverage of every page of the 40 source PDFs. PDFs without reviewed cards show zero. You can write custom question/answer cards, choose any registered PDF and a valid page, and include these cards in progress exports.
+
+The design rationale and research are in [Practice design](docs/PRACTICE-DESIGN.md).
 
 ## AI and ChatGPT
 
 After submitting an answer, **Copy for ChatGPT** creates a review pack containing that answer, the question, rubric and reviewed summaries with source references. Paste it into ChatGPT or this chat. It does not send anything automatically, include original PDFs or synchronise feedback back into the app.
 
-Automatic semantic feedback is not connected. The optional adapter expects a separately secured backend; see [integration notes](docs/AI-INTEGRATION.md). No API key belongs in this repository or the browser. Local text checks work without an AI service and are explicitly not grading.
+Automatic semantic feedback is not connected. The optional adapter expects a separately secured backend; see [integration notes](docs/AI-INTEGRATION.md). No API key belongs in this repository or the browser. Case criteria and self-assessment work offline.
 
 ## Sources and privacy
 
