@@ -1,7 +1,8 @@
+import {validateChoiceExams} from './choice.js';
 import {CASES} from './practice-bank.js';
 import {cardBank} from './flashcards.js';
 export const VERSION=1;
-export const freshState=()=>({schema:VERSION,revision:0,sessions:[],cards:{},customQuestions:[],customSources:[],reviews:[],customCards:[],flashSession:null,demo:false});
+export const freshState=()=>({schema:VERSION,revision:0,choiceExams:[],sessions:[],cards:{},customQuestions:[],customSources:[],reviews:[],customCards:[],flashSession:null,demo:false});
 export const uid=()=>globalThis.crypto.randomUUID();
 export const words=t=>t.trim()?t.trim().split(/\s+/u).length:0;
 export const normalized=t=>t.toLocaleLowerCase('nb').normalize('NFKC');
@@ -105,5 +106,5 @@ const ids=new Set();
  }}
  for(const [id,c]of Object.entries(input.cards))if(!knownCard(id)||!obj(c)||!num(c.interval)||c.interval>180||!num(c.reps)||!num(c.due))fail();
  for(const r of input.reviews)if(!obj(r)||!knownCard(r.id)||!num(r.at)||!['again','hard','good','easy'].includes(r.rating))fail();
- return {schema:1,revision:input.revision,sessions:input.sessions,cards:input.cards,customQuestions:custom,customSources,customCards,flashSession,reviews:input.reviews,demo:input.demo};
+ return {schema:1,revision:input.revision,choiceExams:validateChoiceExams(input.choiceExams??[]),sessions:input.sessions,cards:input.cards,customQuestions:custom,customSources,customCards,flashSession,reviews:input.reviews,demo:input.demo};
 }

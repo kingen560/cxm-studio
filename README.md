@@ -8,6 +8,7 @@ Unofficial essay and case practice for Customer Experience Management, Fall 2026
 
 - 28 original essay/case questions and 36 reviewed concepts across 12 topics.
 - Untimed practice, 15–120 minute focus sessions and a 180-minute simulation with four varied questions. The four tasks target diagnosis, design, evaluation and synthesis. Their suggested writing times total 165 minutes, leaving 15 minutes for planning and review. This is a practice structure.
+- Multiple-choice exam with 12 questions across 12 topics, a 25-minute timer, shuffled answers, explanations and local attempt history. Each new exam draws from 24 items.
 - Autosaved drafts, editable submitted answers, preserved version history, case-specific review criteria and rubric self-assessment.
 - Personal learning gaps, new tests from those gaps, mini-lessons, progress statistics and export/import.
 
